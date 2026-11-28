@@ -1,5 +1,350 @@
 [
   {
+    "slug": "t-08b37e40e4",
+    "category": "실시간 급상승",
+    "keyword": "elche vs atlético",
+    "traffic": "100+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "Lee Kang-in scores as Atlético Madrid leads Elche 3-1 at halftime",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/en/en-sports/2026/11/29/YB4THIZZGZCOFMKOMLM66JMGOQ/"
+      },
+      {
+        "title": "Atletico can move into second and close gap on Barcelona with win over Elche",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/en/en-sports/2026/11/29/SMOSHQY72NCSFIZVBFF6FEVWVY/"
+      },
+      {
+        "title": "😱 What a start for Atleti at Elche! 0-2 in six minutes",
+        "source": "OneFootball",
+        "url": "https://onefootball.com/en/news/what-a-start-for-atleti-at-elche-0-2-in-six-minutes-43859072"
+      }
+    ]
+  },
+  {
+    "slug": "t-65702b66cf",
+    "category": "실시간 급상승",
+    "keyword": "플레이스테이션",
+    "traffic": "200+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "“진짜같은 가상세계”… 출시 첫날 매출 5조원, 직장선 ‘GTA 휴가’",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261127/135105301/2"
+      },
+      {
+        "title": "[게임위드인] 'GTA 6'가 몰입의 경험을 만들어낸 비법은",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261127158200017"
+      },
+      {
+        "title": "[보안으로 본 게임] GTA 6, 범죄 활극에서 포착된 물리보안 요소는?",
+        "source": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147587"
+      }
+    ]
+  },
+  {
+    "slug": "t-d9ed6e72e8",
+    "category": "실시간 급상승",
+    "keyword": "입스위치 대 애스턴 빌라",
+    "traffic": "1000+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "Match Summary",
+        "source": "BBC",
+        "url": "https://www.bbc.com/sport/football/live/cmz9823qpznet"
+      },
+      {
+        "title": "Ipswich Town v Aston Villa: Premier League – live",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live"
+      },
+      {
+        "title": "Premier League predictions & Jones Knows' best bets: Arsenal vs Manchester City and more!",
+        "source": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/13616076/premier-league-predictions-and-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more"
+      }
+    ]
+  },
+  {
+    "slug": "t-7acc94db3c",
+    "category": "실시간 급상승",
+    "keyword": "맨체스터 유나이티드 fc",
+    "traffic": "100+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "'드디어 선발 기회 잡았는데' 맨체스터 유나이티드 640억 공격수 끝내 방출 고려!…\"대체자 구하면 떠날 가능성 있다\"",
+        "source": "마이데일리",
+        "url": "https://www.mydaily.co.kr/page/view/2026112817124678631"
+      },
+      {
+        "title": "맨유도 이제는 포기하나! 어느덧 29세…'주급 6억' 래시포드 \"매각 가능성 열어둬\"",
+        "source": "Your Field",
+        "url": "https://yourfield.nexon.com/today/view/2025052909553738459?type=all"
+      },
+      {
+        "title": "\"시메오네가 원한다\", 맨유 떠나 이강인과 뛸 가능성 제기...포체티노도 신뢰 안 해→계약 만료 앞두고 이적 유력",
+        "source": "인터풋볼",
+        "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699128"
+      }
+    ]
+  },
+  {
+    "slug": "t-8f42807d26",
+    "category": "실시간 급상승",
+    "keyword": "프리미어리그 경기",
+    "traffic": "100+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "세메뇨, 복귀 임박",
+        "source": "Manchester City FC",
+        "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-press-conference-injury-news-63931387"
+      },
+      {
+        "title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
+        "source": "스포츠경향",
+        "url": "https://sports.khan.co.kr/article/202611280937003"
+      },
+      {
+        "title": "‘PL 2연패에 승점 100점 왕조까지 세운다’ 단독 선두 아스널의 거침없는 야망... 맨시티전 앞둔 아르테타 “그 기록에 가까워져야 우승!”",
+        "source": "인터풋볼",
+        "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=699436"
+      }
+    ]
+  },
+  {
+    "slug": "t-2a24984c19",
+    "category": "실시간 급상승",
+    "keyword": "엘체 대 아틀레티코",
+    "traffic": "10000+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "'이강인 리그 3호골 대폭발' ATM, 엘체 상대 전반전 3-1 리드 마무리...그리말도 알바레스도 '골맛' - 머니투데이",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/sports/2026/11/29/202611290316774902O"
+      },
+      {
+        "title": "'이강인 리그 3호골 대폭발' ATM, 엘체 상대 전반전 3-1 리드 마무리...그리말도+알바레스도 '골맛'",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/sports/football/2026/11/29/MYZGKNDFMI3TAOJXHBRTCZBTHA/"
+      },
+      {
+        "title": "'이강인 선발 출격' 아틀레티코, 레알 마드리드 제치고 2위 오를 기회...'16위' 엘체 잡고 바르셀로나와 승점 2점 차 만들까",
+        "source": "미주중앙일보",
+        "url": "https://www.koreadaily.com/article/20261128093238003"
+      }
+    ]
+  },
+  {
+    "slug": "t-0a882aefd1",
+    "category": "실시간 급상승",
+    "keyword": "비정규직",
+    "traffic": "100+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "또 급식 대신 빵‥10년째 파업에 학교 3곳 중 1곳 점심 멈췄다",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869197_37004.html"
+      },
+      {
+        "title": "\"급식 멈췄다\" 학교비정규직 하루 총파업...교육부, 비상 대응",
+        "source": "YTN",
+        "url": "https://www.ytn.co.kr/_cs/_ln_0103_202611272217501967_005.html"
+      },
+      {
+        "title": "밥 대신 빵과 우유…일부 학교 급식·돌봄 차질",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8724772"
+      }
+    ]
+  },
+  {
+    "slug": "t-d93bd295b0",
+    "category": "실시간 급상승",
+    "keyword": "hamburg vs bayern",
+    "traffic": "100+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "Bayern draw with Hamburg and miss chance to reclaim Bundesliga lead",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/en/en-sports/2026/11/29/TMKWT2M3FJGP5O2RYMHULTPRDQ/"
+      },
+      {
+        "title": "Licensable picture: Hamburger SV V FC Bayern Munich: Matchday 11 - Bundesliga",
+        "source": "Reuters Connect",
+        "url": "https://www.reutersconnect.com/item/hamburger-sv-v-fc-bayern-munich-matchday-11-bundesliga/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBDWTdOWDI"
+      },
+      {
+        "title": "\"It doesn't look good\" – Kompany delivers worrying update on Laimer injury",
+        "source": "Bulinews",
+        "url": "https://bulinews.com/laimerinjuryupdate"
+      }
+    ]
+  },
+  {
+    "slug": "t-94c83a4b6b",
+    "category": "실시간 급상승",
+    "keyword": "바이에른 뮌헨",
+    "traffic": "200+",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "'1위 BVB와 승점 2점 차' 자존심 상한 바이에른, 함부르크전 김민재 선발 출전...황희찬·이재성은 벤치 대기",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-football/2026/11/28/GVRDKZLDME3TANRVMU4TKMJSGE/"
+      },
+      {
+        "title": "'키미히, 상대 머리채 콱' 충격 퇴장 바이에른, 함부르크 원정서 0-0 무승부...김민재 풀탕임에도 선두 탈환 실패 - 머니투데이",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/sports/2026/11/29/202611290124774747O"
+      },
+      {
+        "title": "[공식발표] '韓 국가대표' 김민재의 어깨가 무거워졌다!…주축 선수들 줄줄이 이탈한 뮌헨, 함부르크전 선발 명단 공개",
+        "source": "포포투",
+        "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101462"
+      }
+    ]
+  },
+  {
+    "slug": "n-3f3414b1b5",
+    "category": "경제·증시 브리핑",
+    "keyword": "'젠슨 황 불륜 상대' 연계 중국 시설에서 엔비디아 최첨단 칩 발견",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "'젠슨 황 불륜 상대' 연계 중국 시설에서 엔비디아 최첨단 칩 발견",
+        "source": "YTN",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTRlM1blVzNEZZTnBJdnlVTWZUTFQwTTI5RDloTUh6UFpCTGF1N1VPa0dRd3Ftc19KVUZtOEUwT1dWazlQQXVpTmg2VzRPeWloSktFdDloTFZaY0h2RXc?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-54b4090719",
+    "category": "경제·증시 브리핑",
+    "keyword": "가죽 재킷 대신 470만원짜리 '겸손' 택한 젠슨 황…신발도 에르메스",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "가죽 재킷 대신 470만원짜리 '겸손' 택한 젠슨 황…신발도 에르메스",
+        "source": "주간조선",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KMmVVdHNnWXlCVjRILTlmeTVvUktlZVdKWTVPQUkzSExZQkhrTnEzT25idExOZXpub01waUg4bk05M0cxNWFpUmJubUtYU0xmNHBEVFBfXzY3NlRYTENxeU1LSjZzbVo3T3hJ?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-6cf0f8a83c",
+    "category": "경제·증시 브리핑",
+    "keyword": "[다음주 경제] 증안펀드 가동 윤곽…한은 잠재성장률 추정치도",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "[다음주 경제] 증안펀드 가동 윤곽…한은 잠재성장률 추정치도",
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX2hnbnJTM00yMWl3cldMVHVRNElLU3kwSnhfanZFNjEtUWdDYTU5aG9HUUh3eHlhYnRadHFwYkx5SG8zUXNVRmM3cnd6WllMNHNLclFxN3lFbGvSAWBBVV95cUxOUXAyZmg5eHVndUs5SEJtV09GS1Z3SVRMejRzQWU5aXRhcjJ4YlVPYXJTSU5VSlNXb1NqY1ktclVNaDM5OEUzNnBZR0dReEJTaVJQU3B3ZUR4akd1b19xVWE?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-cefee89490",
+    "category": "경제·증시 브리핑",
+    "keyword": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀",
+        "source": "한겨레",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CZTcyVWR2aXp0dlk0SThEZ2tIekF3SFVDemRLMmQwN0hDNzJPQlBKQU5ZUXRGRE0xOFNwMVB0MHFoWDdOcmx3OU0wM1I1SHNCcENKbjV0WXlJTUNOUG5uV05IYndDdw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-aea78ca30c",
+    "category": "IT·테크 브리핑",
+    "keyword": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래",
+        "source": "한겨레",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-ed2e895fba",
+    "category": "IT·테크 브리핑",
+    "keyword": "젠슨 황 불륜녀, 무슨 짓을 한거야…중국 시설서 발견된 물건 '충격'",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "젠슨 황 불륜녀, 무슨 짓을 한거야…중국 시설서 발견된 물건 '충격'",
+        "source": "네이트",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02MDRwLUdSRDJjNTZMLUtOTTc1QklRWElYOUZROVIzT2xMdUpCeEZLdjJaTTl3OThtTlA2U2k3U2lUcFZCMWhwdDVmaDhqTm5taW9tdlRn?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-8dd85d2577",
+    "category": "IT·테크 브리핑",
+    "keyword": "해뜨는 ‘동해’가 AI 거점으로... GS, 아시아 최대 데이터센터 첫 삽",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "해뜨는 ‘동해’가 AI 거점으로... GS, 아시아 최대 데이터센터 첫 삽",
+        "source": "조선일보",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjd0NC15b2Rjb0otTmdRaC1TelM4b1RTUFI1UVFoY3JIa2g3dkFQdjRJTkFTZkxEZUlKNmYzbW5Vc1Y1SGVoLXVfS1dxbTAzQVBWUW9hWFBLcXUySnl2d3NOYVdCUGJyU2w3bG5LdUJKMEsyVkxfdnRSOE9QVHU3TA?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-da8a90c93b",
+    "category": "IT·테크 브리핑",
+    "keyword": "한국 제조업 ‘로봇 밀도’ 세계 1위…세계 평균 7배 [데이터로 보는 세상]",
+    "traffic": "주요 이슈",
+    "date": "2026-11-29",
+    "updated": "2026-11-29 04:56 KST",
+    "news": [
+      {
+        "title": "한국 제조업 ‘로봇 밀도’ 세계 1위…세계 평균 7배 [데이터로 보는 세상]",
+        "source": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybTVRQ04wU3R3QzVYODJIa19Hc0M2UjdKQmRmRkZvQ2hmdlUzNThnNHlRbjY3NFZiUGR3LVhtTldvMGdtTU1OU1drMXFWTFJJMjlDbkZn?oc=5"
+      }
+    ]
+  },
+  {
     "slug": "t-e4cbe8de96",
     "category": "실시간 급상승",
     "keyword": "브래디",
@@ -1541,341 +1886,6 @@
         "title": "\"이재용, '반도체 장기구매할게' 머스크에 '그럼 뭘 해줄건데'\"",
         "source": "연합뉴스",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04TjBVSEh1SHQ5RXFaM0tOSHBrMzZmTDJPUzhINVlFN29Ea2ZVaGs5c0Vya1R2aTZHUEY2R2VmNnR2YW1pZXROY2ZwaTRkZXhXWkVoc1h3S1V5RE3SAWBBVV95cUxNbWxwczBRbUktS3BrampndUk4bDdxODRSMHA2VXVjMjk4ZTk4Tm5SVW1UNU1xVjMtNXg2eVNSdG9Sa1JFLTJxc3FhQUE4WDJQRlEyazMyV0didWNXd05tSEU?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-ba41f1ee04",
-    "category": "IT·테크 브리핑",
-    "keyword": "\"삼성·애플도 못 피한다\"…20만원 들고 폰 사러 갔다가 '날벼락'",
-    "traffic": "주요 이슈",
-    "date": "2026-11-27",
-    "updated": "2026-11-27 03:58 KST",
-    "news": [
-      {
-        "title": "\"삼성·애플도 못 피한다\"…20만원 들고 폰 사러 갔다가 '날벼락'",
-        "source": "한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xU3RxTnJ5aTNzZEVFMmp4WDIxZzVkTVo4TE9LSVM2R3VtSTdiWHhONGNYZUJsWXltQUpSSWlZOElNV2dGcklqRkduc29LVFpmdVRwR09WcFVydw?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-e06968010a",
-    "category": "IT·테크 브리핑",
-    "keyword": "메모리 수퍼사이클의 균열…낸드플래시, 왜 D램보다 먼저 꺾이나",
-    "traffic": "주요 이슈",
-    "date": "2026-11-27",
-    "updated": "2026-11-27 03:58 KST",
-    "news": [
-      {
-        "title": "메모리 수퍼사이클의 균열…낸드플래시, 왜 D램보다 먼저 꺾이나",
-        "source": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdzF5WDdxcWczc25kMWUzT1dUOGVXYjAxVlVoZ3lLbzNEbFdmTnoyRVpISExhUk1GaVFEOGJTZjNfNlQzV3NZdHdIaGphVUtJQllBcXBrZkt6YU9LS0ZLbjVRbVlRVVlaOXg2eFhnbGFvOVJOMmdZaTBVbm51OFVWVnI3MA?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-9bcb907c20",
-    "category": "IT·테크 브리핑",
-    "keyword": "삼성전기, 11년만에 1.7조 규모 자사주 소각...\"주주환원 강화\"",
-    "traffic": "주요 이슈",
-    "date": "2026-11-27",
-    "updated": "2026-11-27 03:58 KST",
-    "news": [
-      {
-        "title": "삼성전기, 11년만에 1.7조 규모 자사주 소각...\"주주환원 강화\"",
-        "source": "이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOG9QYUZVaVpZZ0x3SjRvdS1VMDVkSlBobUxwQlhfMlJ2TEQ1a1Vkd2JnVkhTWGVRZUhxNVhCQkJCdXZha21yclJXZnhJX1FialhJdkVDc09PMi0yb0lQTUxNaDBsZHNXRXNzRGE5VExFbXE0QzlFdUctWXpnd3QzeQ?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-32d22a1a30",
-    "category": "IT·테크 브리핑",
-    "keyword": "머스크 \"美 어린이에게 스페이스X 주식 2주씩 기부\"... 24조원 규모",
-    "traffic": "주요 이슈",
-    "date": "2026-11-27",
-    "updated": "2026-11-27 03:58 KST",
-    "news": [
-      {
-        "title": "머스크 \"美 어린이에게 스페이스X 주식 2주씩 기부\"... 24조원 규모",
-        "source": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWl1bVBmN200bUNLOE85dmlfVW5jVzZHSXNRRy1Va3psemJwRFNDOG1oSGl3QnFscVRQNG1JNHhmVVI3cWlaNThiRjdON2tYMTlwZ1dHcGFJM1hRcU1fdkdrNjl2SHBIbXVmVFBQN0U3MUxRd2tFT0tTazNPTmJjQnBISkc?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "t-897ac84812",
-    "category": "실시간 급상승",
-    "keyword": "김민식",
-    "traffic": "500+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "프로야구 LG, 2회 우승 포수 김민식 영입",
-        "source": "중앙일보",
-        "url": "https://www.joongang.co.kr/article/25482153"
-      },
-      {
-        "title": "FA 박동원 놓칠 경우 대비일까...SSG 방출 김민식, LG 전격 계약 \"풍부한 경험으로 포수 뎁스 강화\" - 머니투데이",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/sports/2026/11/26/202611261003774987O"
-      },
-      {
-        "title": "LG, 김민식 영입 확정 “팀이 원하는 역할 잘 안다”",
-        "source": "스포츠경향",
-        "url": "https://sports.khan.co.kr/article/202611261008003"
-      }
-    ]
-  },
-  {
-    "slug": "t-037f8e3d7e",
-    "category": "실시간 급상승",
-    "keyword": "골든글러브",
-    "traffic": "200+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "[IS 포커스] '닌자'의 다음 은신처는 한국? NPB 골든글러브 야노, KBO행 가능성 타진",
-        "source": "일간스포츠",
-        "url": "https://isplus.com/article/view/isp202611240034"
-      },
-      {
-        "title": "\"사과 안 하면 고소하겠다\" 결국 진흙탕 싸움 가나...'좀비 담배 파문' 히로시마 도요 카프 前 선수 3인, 구단 일방적 방출에 '법적 대응 불사'",
-        "source": "스포탈코리아",
-        "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553708771"
-      },
-      {
-        "title": "\"한국 스카우터 눈길 끌었다\" 논란은 논란이고, 실력은 실력인가…'좀비담배' 논란의 日 스타, KBO와 깜짝 링크 \"회의적 시선 불가피\"",
-        "source": "스포츠조선",
-        "url": "https://www.sportschosun.com/baseball/2026-11-22/202611220100134460012666"
-      }
-    ]
-  },
-  {
-    "slug": "t-b4c37685ae",
-    "category": "실시간 급상승",
-    "keyword": "빅쇼트",
-    "traffic": "1000+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "마이클 버리, 나스닥 100 풋옵션 전량 매도…“포트폴리오는 롱 중심”",
-        "source": "Investing.com 한국어",
-        "url": "https://kr.investing.com/news/stock-market-news/article-2190694"
-      },
-      {
-        "title": "‘빅쇼트’ 버리, 나스닥 하락 베팅 청산…엔비디아 재매도 예고",
-        "source": "글로벌이코노믹",
-        "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112608153972229a1f309431_1"
-      },
-      {
-        "title": "'빅쇼트' 버리 \"엔비디아, 200달러 근접하면 다시 공매도\"",
-        "source": "연합인포맥스",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446580"
-      }
-    ]
-  },
-  {
-    "slug": "t-665b3d3acd",
-    "category": "실시간 급상승",
-    "keyword": "kbo mvp",
-    "traffic": "200+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "Kim Do-yeong wins second KBO MVP after leading league in home runs",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/en/en-sports/2026/11/26/EECVILMVRVDGPNOZBVJSAPCUIE/"
-      },
-      {
-        "title": "Eagles catcher Heo In-seo voted KBO's top rookie for 2026",
-        "source": "Yonhap News Agency",
-        "url": "https://en.yna.co.kr/view/AEN20261126007800315"
-      },
-      {
-        "title": "There was nothing unusual about it. Heo In-seo (Hanwha Eagles) was honored with the Rookie of the Ye..",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/en/sports/12219431"
-      }
-    ]
-  },
-  {
-    "slug": "t-c74f850326",
-    "category": "실시간 급상승",
-    "keyword": "허인서",
-    "traffic": "200+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "김경문이 키운 '제2의 양의지' 허인서, 16년 만의 포수 신인왕",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261126141700007"
-      },
-      {
-        "title": "'허인서의 시대 시작인가' 16년 만의 포수 신인왕, 한화에서 나왔다! \"올해 잘했다고 나태해지지 않겠다\"",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/baseball/2026/11/26/MY4TKMBRMJTGMOLGGYZDCOLEMI/"
-      },
-      {
-        "title": "홈런 20개 친 포수 허인서, KBO 신인상·수비상 동시 수상",
-        "source": "한겨레",
-        "url": "https://www.hani.co.kr/arti/sports/baseball/1289260.html"
-      }
-    ]
-  },
-  {
-    "slug": "t-8d05763242",
-    "category": "실시간 급상승",
-    "keyword": "김민석",
-    "traffic": "200+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "김민석, 오늘 충북 음성에서 ‘소방 현장 대응력 강화’ 간담회",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8722794"
-      },
-      {
-        "title": "신용한 충북지사, 김민석 대표에게 국립소방병원 육성 등 건의",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261126151800064"
-      },
-      {
-        "title": "김민석, 오늘 충북 음성에서 소방관과 현장 간담회…민원 청취",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202611260729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-      }
-    ]
-  },
-  {
-    "slug": "t-0bbe601bf8",
-    "category": "실시간 급상승",
-    "keyword": "백철승",
-    "traffic": "100+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "현대차그룹, 위기 속 안정 선택...계열사 4곳 수장 교체",
-        "source": "지디넷코리아",
-        "url": "https://zdnet.co.kr/view/?no=20261126105023"
-      },
-      {
-        "title": "현대차·기아 사장 유임…현대모비스 신임 대표에 백철승",
-        "source": "연합인포맥스",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446649"
-      },
-      {
-        "title": "신임받은 현대차 무뇨스, 글로벌 불확실성 넘어 부진 탈출 과제",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261126084000003"
-      }
-    ]
-  },
-  {
-    "slug": "t-329b8721d5",
-    "category": "실시간 급상승",
-    "keyword": "맥도날드",
-    "traffic": "1000+",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "햄버거 먹으러 새벽 2시 오픈런…맥도날드에 300명 몰렸다 [권용훈의 트렌드워치]",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202611250457i"
-      },
-      {
-        "title": "애슐리퀸즈, '그랜드 롯데몰 수지점' 개점…340여석으로 확장",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261124093200030"
-      },
-      {
-        "title": "이랜드이츠 애슐리퀸즈, 롯데몰 수지점 확장 리뉴얼",
-        "source": "로이슈",
-        "url": "https://www.lawissue.co.kr/view.php?ud=202611241826511402204ead0791_12"
-      }
-    ]
-  },
-  {
-    "slug": "n-aab9444ff7",
-    "category": "경제·증시 브리핑",
-    "keyword": "[속보] 한은 총재 \"주식시장 침체가 민간 소비에 영향 미쳐\"",
-    "traffic": "주요 이슈",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "[속보] 한은 총재 \"주식시장 침체가 민간 소비에 영향 미쳐\"",
-        "source": "연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uUEJhbzJLQ2lFMHFWQlE2Q1pEYlNSdndWYmJCS2lMSE1KQl9ITFJQaVVDOG95WTNaa3U0M0RDMVB2U1NsdVIzM1BKWEtIdldJdkNKelhnY0t3QU3SAWBBVV95cUxPWmFUamFSMU5NZlJGLVl4YVc0WXlNaFNJQUYyT0FocENxUEdOeUMtQ0Fpd0NwaUtVZUQ5SEtXSmRlTFRjUS0tdGEyQzRLOFowMWxmRjZOWjJLbkcyMUxxMjk?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-97a4da1d07",
-    "category": "경제·증시 브리핑",
-    "keyword": "서울 아파트값 94주째 상승…한강벨트 하락세 확산에 상승률은 최저",
-    "traffic": "주요 이슈",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "서울 아파트값 94주째 상승…한강벨트 하락세 확산에 상승률은 최저",
-        "source": "연합뉴스TV",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3cG9lUjRjTGhZLVMyZ1ZScHpSSjBDcHFycldLRTU3MG5qQ042cFA2eVJwQ1pIVER5em9sVDg2TENNR0phZ2RhYXk3eEEzX3hHcGFNSnJpVTBXcjRzcGZVR3YwU283TE0?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-5d48866a0e",
-    "category": "경제·증시 브리핑",
-    "keyword": "[단독] 증안펀드 투자관리위 긴급 소집…5대 금융지주 회장도 모인다",
-    "traffic": "주요 이슈",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "[단독] 증안펀드 투자관리위 긴급 소집…5대 금융지주 회장도 모인다",
-        "source": "한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hT1R1LVd1clNkWUc4aFZ3cGdvUFpNSkUzTWNYdENyczhWaXJIS1ZMSmlQRWQwX096U05XVVNiZ3hnZlhIdThselhoclhNOTZ3Ukt3cDZpZmc5Zw?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-244ab7fb73",
-    "category": "경제·증시 브리핑",
-    "keyword": "젠슨 황 복귀시키려 ‘전시동원법’까지 검토한 미 국방부",
-    "traffic": "주요 이슈",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "젠슨 황 복귀시키려 ‘전시동원법’까지 검토한 미 국방부",
-        "source": "한겨레",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdkVqVndSZVdRWGxHODNSbGR6UHBrSTFCZk1DUVlSd1VGMVZ2TzBOMWg1UDFVbWJmYURFT05kUjNWdm1GTXB2V3V5dkdIVThSQkVObTVKU1M1LWNQdWluX3l1NHU4aWc1V3JINWZzNVpoQUNOR0tDVHZqN2cwTmUteFZB?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-760eee6457",
-    "category": "IT·테크 브리핑",
-    "keyword": "젠슨 황, 떠났던 직원도 돌아올까…복귀 하루 만에 전 직원 앞 사과",
-    "traffic": "주요 이슈",
-    "date": "2026-11-26",
-    "updated": "2026-11-26 17:08 KST",
-    "news": [
-      {
-        "title": "젠슨 황, 떠났던 직원도 돌아올까…복귀 하루 만에 전 직원 앞 사과",
-        "source": "조세일보",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMm9zVFc1UWtSY2dDSUFSZmYyX1lKT2ZLalQtVGRSNDlLZklZY2o1WFRUczk1T285SFFNUGNCNm9ubUVJc2ktckI1alEtUFhHbGk1WDVpNG1PdDF4RFlj?oc=5"
       }
     ]
   }
