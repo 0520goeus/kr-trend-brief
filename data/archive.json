@@ -1,5 +1,290 @@
 [
   {
+    "slug": "t-68946ba101",
+    "category": "실시간 급상승",
+    "keyword": "정기예금",
+    "traffic": "500+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261205042600002"
+      },
+      {
+        "title": "은행권 수신금리 경쟁 치열…KB·우리 이어 하나도 인상",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/finance/2026/12/06/2026120610275532872"
+      },
+      {
+        "title": "대기업·금융기관 뭉칫돈 유입…5대 은행 정기예금 7조원 늘어",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12227000"
+      }
+    ]
+  },
+  {
+    "slug": "t-dfe6122378",
+    "category": "실시간 급상승",
+    "keyword": "이정현",
+    "traffic": "100+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "이정현, 27일 비연예인 연인과 결혼한다",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261206_0003897294"
+      },
+      {
+        "title": "'미스터션샤인' 속 그 일본군…배우 이정현 27일 결혼한다",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120609042191586"
+      },
+      {
+        "title": "'신병' 이정현, 12월 27일 비연예인 연인과 결혼 [공식]",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/GMYGCODCMNSDIMLBGQZWGNTDGY/"
+      }
+    ]
+  },
+  {
+    "slug": "t-65fe5f4c40",
+    "category": "실시간 급상승",
+    "keyword": "비건뉴스",
+    "traffic": "500+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "포르투갈 치즈 응고제는 식물성…양젖 쓰면 비건 아냐",
+        "source": "비건뉴스",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=417408"
+      },
+      {
+        "title": "등기우편 배송조회는 우체국에서 13자리 번호로",
+        "source": "비건뉴스",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=417411"
+      },
+      {
+        "title": "“왜 복층창 가장자리부터 젖을까?” 낮은 표면온도와 실내 습도 때문",
+        "source": "비건뉴스",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=417410"
+      }
+    ]
+  },
+  {
+    "slug": "t-9ce5fa4eb4",
+    "category": "실시간 급상승",
+    "keyword": "광산",
+    "traffic": "200+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8731186"
+      },
+      {
+        "title": "파키스탄 무장단체, 광산 습격 인질극...외국인 등 8명 살해",
+        "source": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0104_202612061019092310"
+      }
+    ]
+  },
+  {
+    "slug": "t-c920391fa3",
+    "category": "실시간 급상승",
+    "keyword": "앤 트로픽",
+    "traffic": "1000+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "AI로 인터넷 암호 약점 찾아내고 ‘깜짝’···오픈AI·앤트로픽 “내년 초까지 암호체계 전환”",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612061122001"
+      },
+      {
+        "title": "비트코인, 4만달러 붕괴서 회복…앤트로픽·오픈AI “차세대 암호 전환 내년 상반기로 앞당겨”",
+        "source": "서울경제",
+        "url": "https://www.sedaily.com/article/20123255"
+      },
+      {
+        "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+        "source": "GeekNews",
+        "url": "https://news.hada.io/topic?id=38430"
+      }
+    ]
+  },
+  {
+    "slug": "t-79c6f7429e",
+    "category": "실시간 급상승",
+    "keyword": "골프",
+    "traffic": "2000+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "안병훈, 캐피탈닷컴 호주오픈 공동5위…니만, 연장 우승으로 3년 만 정상 탈환",
+        "source": "국민일보",
+        "url": "https://www.kmib.co.kr/article/20261206500768"
+      },
+      {
+        "title": "‘LIV 갔던’ 안병훈, 유럽 투어서 시즌 첫 ‘톱5’…이정환은 공동 29위",
+        "source": "스포츠경향",
+        "url": "https://sports.khan.co.kr/article/202612061520003"
+      },
+      {
+        "title": "[호주오픈] 네르가르드-페테르센의 러프샷",
+        "source": "국제뉴스",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772488"
+      }
+    ]
+  },
+  {
+    "slug": "t-5d73ffec2f",
+    "category": "실시간 급상승",
+    "keyword": "수원 kt 대 부산 kcc",
+    "traffic": "1000+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "'1순위' 신인 이동근 데뷔한 프로농구 kt, 현대모비스에 완승",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261204172600007"
+      },
+      {
+        "title": "[AI상보] '배스 30점' KT, 현대모비스 85-69 완파…전체 1순위 신인 이동근 데뷔",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261204001164"
+      },
+      {
+        "title": "프로 데뷔전 치른 1순위 신인 이동근 “아직도 꿈같아…득점 보탬되겠다”",
+        "source": "한겨레",
+        "url": "https://www.hani.co.kr/arti/sports/basketball/1290627.html"
+      }
+    ]
+  },
+  {
+    "slug": "t-74b59e186c",
+    "category": "실시간 급상승",
+    "keyword": "경제",
+    "traffic": "1000+",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261205040600002"
+      },
+      {
+        "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/"
+      },
+      {
+        "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
+        "source": "대한민국 정책브리핑",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977271"
+      }
+    ]
+  },
+  {
+    "slug": "n-07f918a5fc",
+    "category": "경제·증시 브리핑",
+    "keyword": "비트코인 4만 달러 위협…AI·양자컴퓨터 암호 무력화 공포",
+    "traffic": "주요 이슈",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "비트코인 4만 달러 위협…AI·양자컴퓨터 암호 무력화 공포",
+        "source": "JTBC",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbkpkQmVhNDdaX08zZ3RhS1lNclM0eTJUdC15TVZHY29TaEw2c3h1c1lvcjM3dUd5eWtFcmZYLWMyWXRLR0daTTFmYS1ZZXBVZTlFSw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-9ce89acf7c",
+    "category": "경제·증시 브리핑",
+    "keyword": "미국 CIA 국장, 젠슨 황 ‘불륜 미신고’ 공개 비판",
+    "traffic": "주요 이슈",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "미국 CIA 국장, 젠슨 황 ‘불륜 미신고’ 공개 비판",
+        "source": "KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYnNLcE5hRzZBbnpMRl81Z3RFVmNMdXN5MHRxV1dUd25kT3pIRDRmblRnUGxiSTJmc0FGdjdvMkNpOHEtWHkzQW5lR18ycDFhZjZaM0lUb1Rva2c?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-0d68a3d965",
+    "category": "경제·증시 브리핑",
+    "keyword": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수",
+    "traffic": "주요 이슈",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "나스닥 23시간거래 개시…개인, 7~11월 미 주식·채권 33조원 순매수",
+        "source": "한겨레",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQnUwengtQVBJYlc2Sk1MME5HVEdBR2c2TUw4dGt5N2NjZmNacWVIaDRuNkxjTzF6S20tai1zd2tqTFRrY1h3NE8tZnZyR3R0YzA4VUMzcUQ2cEYxYXhQdFpXakpSckE?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-a812e773ac",
+    "category": "경제·증시 브리핑",
+    "keyword": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표",
+    "traffic": "주요 이슈",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "\"인터넷 암호체계 취약점 발견\"…오픈AI·앤트로픽 공동 발표",
+        "source": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oWjVmVVpwdEhJeFViSVYySTlnVW9FTmgtYnJCd29PSkdaRWpxc3N4VkRxbDlKVS13bVMxV0RfdmdzR2FZU3REMlAxLVZQdkdSRVpBQ3JIMGdaa3hLRzROekk2TnpfVU5TSWJ6dHlrOE4?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-3cee0b7f59",
+    "category": "IT·테크 브리핑",
+    "keyword": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
+    "traffic": "주요 이슈",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
+        "source": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VbnZmOWZOQzVhdUFpRmxRZVlqZ0VQbkNDN2VWa3lFNFNDVjdmR00yNXhEWG1EQ3pVczYtVGRwczFVUHl1VmVueHNPR05tWlRSNDhMRHRsUUs2QQ?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-f94f733b12",
+    "category": "IT·테크 브리핑",
+    "keyword": "[단독] 군 정찰위성 소생 또 ‘실패’…“내년 4월 보상 청구”한다지만",
+    "traffic": "주요 이슈",
+    "date": "2026-12-06",
+    "updated": "2026-12-06 16:23 KST",
+    "news": [
+      {
+        "title": "[단독] 군 정찰위성 소생 또 ‘실패’…“내년 4월 보상 청구”한다지만",
+        "source": "KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMVJOMGt4M3ZhWXltTWRKTmpnVzA1bGdaZE0tRXhMUVhMNDUxYjBmTm9MTG9kYmd6VFVXOVRJdTZPSU5iMmpaSzAxTVRoczM2SDdlMVIwSnBJYzQ?oc=5"
+      }
+    ]
+  },
+  {
     "slug": "t-13059ae295",
     "category": "실시간 급상승",
     "keyword": "fc barcelona vs rc celta de vigo standings",
@@ -1621,276 +1906,6 @@
         "title": "Mustafizur's fiery spell leaves South Africa reeling",
         "source": "Daily Observer",
         "url": "https://observerbd.com/news/610950"
-      }
-    ]
-  },
-  {
-    "slug": "n-af6143c5ed",
-    "category": "경제·증시 브리핑",
-    "keyword": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
-        "source": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVlJkYi01ZDdvd1d5OWpoYlQ1V2dvZG13MEpiYlNPVWxGTURobXYydkxtU3FPOExuQ3pGMmg4UTd3SmxPWTFpSDRmNkYtUm0waVR4Y1NaV09fOEJMZzZCY2c1VUJkWC00b2lpOUdGNEw?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-4b0284cd97",
-    "category": "경제·증시 브리핑",
-    "keyword": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
-        "source": "YTN",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NXZmVGE4ME9QNzQ1bzd6OHhVZU5xVGxSdE9VbFFtTU5heG9FdTdCYVU1aXA3S0lUcnVDRmh4Qk1SNDBaX3I3eDFwcHRDdXhkNlJSTW9kNFpiR2FKaFE?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-9de3f2a94e",
-    "category": "경제·증시 브리핑",
-    "keyword": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조",
-        "source": "머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSb2h1eE9pMkNqUkxWZk43QVM4Vi00Y21rWlk0cEpsRVl1dUF5dkY5QkZ4bTg5ZVY3bE9tV2FyQXJ5SWExVmRrMU1YUWVGY1Z0VUNncXltVE5wc1loNGNBQjFwZ0JYZzdl0gFuQVVfeXFMTndGbmxmeDk2ek5MTHZodzJvNVZDY09qUTcyc0Z3X0FsRWFTektmY2pCZHRlc3hBS1lkTmJTd3B3b2tiblNQZVJjZTdJM29sSnZQakVSZGdJWDlKUUpvRHJSY3Y2dTZQbGxyT2dJaFE?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-82ff20aa1b",
-    "category": "경제·증시 브리핑",
-    "keyword": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-        "source": "한겨레",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkdqMzlfM283eVl4OUlCZ25QZDZPUVc5MDUyU3E3OVlheDA0NWFwdlc1SkFXMWRyM2lDTkVCMGxMWUlMZlUxcHFobUF0VkVIMkR0Ylo5V2pkRnVQUGhJMHRGYkN1eldCdG1WNmZjdDJweldLX05tQlJwOGpKVmJxRFVB?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-a674946c96",
-    "category": "IT·테크 브리핑",
-    "keyword": "젠슨황 \"앨리스황과 성적 관계, 올해초까지…사랑하는 사이 아냐\"",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "젠슨황 \"앨리스황과 성적 관계, 올해초까지…사랑하는 사이 아냐\"",
-        "source": "이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHlfU0p6NHFkRHExM285R2VMdHZ1Z2RxMmVLRjBONG1wdGFsWkVMNzl2WFFCTUlfdjFGMmpjbVBlOWp0bkZ6TkcxbXNWejZ5QU9kNVRKQTBXbl9EcXRJa0p2QTVYcDhONHoyMXRPMkZtYkc1cGI1cm1lazZfMlJvOA?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-44d2451062",
-    "category": "IT·테크 브리핑",
-    "keyword": "[속보] ‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "[속보] ‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어",
-        "source": "경향신문",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ubG5wRzBBVW5icTk5SEE4a1JLdDQ0SWR0Ri1TSXZ5amZKcGxXUXZ0YVlRX3pHWmpSMnlOSjkwOUlvVFphN2ZPTjlCVHRlSUJVWjlXMXJRU3ZMd9IBX0FVX3lxTE5uNk95R1h6cmNoRmxVUHRUclluUEphdGxsVWZidUhSeUh6NVpGUE1VcHFENWxhU0ZwcWo4V21FcnMzT1RNNE5Zd1ROMGZIMzhCcFJCX2d0aVBUWGdsb1dF?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-ea5486fc39",
-    "category": "IT·테크 브리핑",
-    "keyword": "2분 만에 배터리 교체하고 AI로 고장 진단… 中기업들 ‘韓 상륙’도 노린다",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "2분 만에 배터리 교체하고 AI로 고장 진단… 中기업들 ‘韓 상륙’도 노린다",
-        "source": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN3ZTY2FwdzIwb3ZuQmVXa0RzVkg0NUdiNmJhRHo5Mm81VkJGVy1CRWV2UUF4b2lNSDAzaFNBaWtIcDQ2bG4tTmN0cWpCdkpfTmFYRGkzUFRRV0h1QUFfbmFFa1dESlNjaVNXbm1RZ1lYdmpfaGVxa1gxcXdLZGVVWGJWazLSAZgBQVVfeXFMT2o0T0c1Z2tBZDE2d2tMRnhpbUU5VF9lQ0hubGtqSDFPTC1BS1ZseUpUY3dUVXJPYjd2Z3BnZDlfN21FT3hyRFI5d0NJQjloSGNtSzNDbDlPY3hiUkY1emVtNjVGZFpyc3cwak54LUljak1UNXc4dUM1SnprTklWa1IwUlBaWjVsT3ZFYVhqZWhlQXdoOThiR0o?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-ba7a49a1fc",
-    "category": "IT·테크 브리핑",
-    "keyword": "\"절 따라오세요\" 로봇 말에… 5명 중 3명, 불길에도 비상구 외면했다",
-    "traffic": "주요 이슈",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 23:43 KST",
-    "news": [
-      {
-        "title": "\"절 따라오세요\" 로봇 말에… 5명 중 3명, 불길에도 비상구 외면했다",
-        "source": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUpIT2JfX0M0MXRZRXdISFMxci1oVVNGS3pSWFFuMUVjbElSZ1RLLWhjb1RKaDJBODdNWjNobmRreEF0ZkdfOGFZSm82N01CdlZxSjBrRTcxNzBIQWdSWHNxbEtmeXZuaDVXNllKSDh4eW1oSHVsYVVBYWFRYkIyMmZ2cw?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "t-262fe0e562",
-    "category": "실시간 급상승",
-    "keyword": "토스뱅크",
-    "traffic": "500+",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 13:08 KST",
-    "news": [
-      {
-        "title": "[단독]토스뱅크, 애플페이 오늘 시작",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261203000065"
-      },
-      {
-        "title": "토스뱅크 체크카드, 애플페이로 쓴다…국내외 결제 지원",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261203115700002"
-      },
-      {
-        "title": "토스뱅크도 애플페이…현대카드·카카오뱅크와 경합, 승부처는 주거래 계좌",
-        "source": "Daum",
-        "url": "https://v.daum.net/v/bZ8YcrGh8k"
-      }
-    ]
-  },
-  {
-    "slug": "t-a7d100ef15",
-    "category": "실시간 급상승",
-    "keyword": "온천",
-    "traffic": "2000+",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 13:08 KST",
-    "news": [
-      {
-        "title": "북항 바다 수로 넘어 육지 온천까지 진출한 ‘부캉이’…부산 대표 캐릭터 ‘부기’ 위상 넘보나",
-        "source": "문화일보",
-        "url": "https://www.munhwa.com/article/11636207"
-      },
-      {
-        "title": "'온천 문화와 도시 브랜드 잇다' 부산 브랜드숍, 롯데백화점서 팝업",
-        "source": "파이낸셜뉴스",
-        "url": "https://www.fnnews.com/news/202612041022147521"
-      },
-      {
-        "title": "부산시, 온천문화 입힌 도시브랜드 팝업스토어 선보여",
-        "source": "국제뉴스",
-        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772167"
-      }
-    ]
-  },
-  {
-    "slug": "t-2066d4ed72",
-    "category": "실시간 급상승",
-    "keyword": "영공",
-    "traffic": "200+",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 13:08 KST",
-    "news": [
-      {
-        "title": "안전지대 사라진 유럽...폴란드 주장에 발끈한 크렘린궁 [자막뉴스]",
-        "source": "YTN",
-        "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584"
-      },
-      {
-        "title": "폴란드 노보그로드에서 훈련 중인 예비군",
-        "source": "뉴시스",
-        "url": "https://mobile.newsis.com/photo/NISI20261204_0002310742"
-      },
-      {
-        "title": "인접국까지 넘어온 러 미사일 피해…나토, ‘선제적 격추’ 놓고 의견 분분",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612032049015"
-      }
-    ]
-  },
-  {
-    "slug": "t-617503126e",
-    "category": "실시간 급상승",
-    "keyword": "nep vs ita",
-    "traffic": "1000+",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 13:08 KST",
-    "news": [
-      {
-        "title": "Everything you need to know as eight teams chase World Cup lifeline in Kathmandu",
-        "source": "The Kathmandu Post",
-        "url": "https://kathmandupost.com/cricket/2026/12/03/everything-you-need-to-know-as-eight-teams-chase-world-cup-lifeline-in-kathmandu"
-      },
-      {
-        "title": "Muhammad Waseem to keep full $210,000 ILT20 salary after being overlooked for UAE tour to Nepal",
-        "source": "The National",
-        "url": "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/"
-      },
-      {
-        "title": "ICC Men's Cricket World Cup Qualifier Playoff - All the squads",
-        "source": "ICC",
-        "url": "https://www.icc-cricket.com/news/icc-men-s-cricket-world-cup-qualifier-playoff-all-the-squads"
-      }
-    ]
-  },
-  {
-    "slug": "t-dc213da729",
-    "category": "실시간 급상승",
-    "keyword": "대한노인회",
-    "traffic": "100+",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 13:08 KST",
-    "news": [
-      {
-        "title": "[대한노인회 이중근]⑤ ‘일자리 발굴부터 권익 보호까지’ 대한노인회의 과제",
-        "source": "이투데이",
-        "url": "https://bravo.etoday.co.kr/view/atc_view/20522"
-      },
-      {
-        "title": "서민의 주거사다리 역할… 지금까지 1조2200억 기부",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/special/special_section/2026/11/26/N3ACK2ESKBFP3ERZCDIFVBDJAY/"
-      },
-      {
-        "title": "이중근 부영그룹 회장, 우정학원 이사장 취임…10월 '이중근 회장' 관심도 전년比 99.9%↑",
-        "source": "빅데이터뉴스",
-        "url": "https://www.thebigdata.co.kr/view.php?ud=202611291600072521d0a8833aad_23"
-      }
-    ]
-  },
-  {
-    "slug": "t-e598555004",
-    "category": "실시간 급상승",
-    "keyword": "한화에어로스페이스",
-    "traffic": "500+",
-    "date": "2026-12-04",
-    "updated": "2026-12-04 13:08 KST",
-    "news": [
-      {
-        "title": "2026년 재외공관 업무보고 - 사진 | 멀티미디어",
-        "source": "대한민국 정책브리핑",
-        "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74618"
-      },
-      {
-        "title": "재외공관장들, 방산·첨단산업 현장 방문…\"주재국과 협력 지원\"(종합)",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261203168751504"
-      },
-      {
-        "title": "재외공관 업무보고 첫 생중계…이 대통령 “국민 언제나 드나들 수 있어야”",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8728459"
       }
     ]
   }
