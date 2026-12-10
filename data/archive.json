@@ -1,5 +1,365 @@
 [
   {
+    "slug": "t-916464980d",
+    "category": "실시간 급상승",
+    "keyword": "제네시스 g90",
+    "traffic": "500+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "“제네시스 또 욕먹겠네, 너 때문에 못살겠다고”…확 바뀐 G90, 벤츠·BMW 죽을 맛? [카슐랭]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12230749"
+      },
+      {
+        "title": "제네시스, ‘더 뉴 G90’ 디자인 공개 | 뉴스 | 현대자동차그룹",
+        "source": "Hyundai Motor Group",
+        "url": "https://www.hyundaimotorgroup.com/ko/news/genesis-new-g90-design-reveal"
+      },
+      {
+        "title": "대형 세단 'G90' 페이스리프트 출시 임박…”제네시스 신차 슈퍼사이클 도래”",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261209_0003902386"
+      }
+    ]
+  },
+  {
+    "slug": "t-1a23208e71",
+    "category": "실시간 급상승",
+    "keyword": "박중훈",
+    "traffic": "500+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "박중훈, 자연산 흑발 비결 \"아버지 닮아 염색 안 해\"",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261207_0003899370"
+      },
+      {
+        "title": "박중훈, 세 자녀 근황 공개…\"첫째 화가, 둘째 IT 디자이너\"",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120808563284249"
+      },
+      {
+        "title": "박중훈 “아침마다 40년째 체중 확인”…60세에도 유지하는 관리 습관 [건강팩트체크]",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Culture/article/all/20261208/135160558/2"
+      }
+    ]
+  },
+  {
+    "slug": "t-20949fd597",
+    "category": "실시간 급상승",
+    "keyword": "tvn",
+    "traffic": "2000+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "TVN24 Biznes i Świat z koncesją na kolejne 10 lat",
+        "source": "Media Marketing Polska",
+        "url": "https://mmponline.pl/medium/tvn24-biznes-i-swiat-z-koncesja-na-kolejne-10-lat"
+      },
+      {
+        "title": "Nagły zwrot ws. koncesji kanału TVN. KRRiT nie czekała z decyzją",
+        "source": "RMF FM",
+        "url": "https://www.rmf.fm/rozrywka/show-biznes/news,n1029661,nagly-zwrot-ws-koncesji-kanalu-tvn-krrit-nie-czekala-z-decyzja.html"
+      },
+      {
+        "title": "Koncesja TVN24 BiS przedłużona z kilkumiesięcznym wyprzedzeniem",
+        "source": "satkurier.pl",
+        "url": "https://satkurier.pl/news/254557/koncesja-tvn24-bis-przedluzona-z-kilkumiesiecznym-wyprzedzeniem.html"
+      }
+    ]
+  },
+  {
+    "slug": "t-9c28a80343",
+    "category": "실시간 급상승",
+    "keyword": "전용기",
+    "traffic": "5000+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "[현장연결] 한준호 \"자질·도덕성 검증 겸허히 수용”…인사청문회 모두발언",
+        "source": "연합뉴스TV",
+        "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210104000csR"
+      },
+      {
+        "title": "청와대 \"한준호, 입장 길게 설명 기회 없었다…장관 되면 리더십 발휘할 것\"",
+        "source": "JTBC",
+        "url": "https://news.jtbc.co.kr/article/NB12332277"
+      },
+      {
+        "title": "최강욱 “학교행사 같이 다녀”…한준호 학적에 그 초등학교 없다",
+        "source": "한겨레",
+        "url": "https://www.hani.co.kr/arti/politics/politics_general/1291348.html"
+      }
+    ]
+  },
+  {
+    "slug": "t-e6b8b4c53d",
+    "category": "실시간 급상승",
+    "keyword": "금융감독원",
+    "traffic": "200+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "[경제스냅] Sh수협은행, 2주간 설득으로 보이스피싱 3억원 피해 막아",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261210094900002"
+      },
+      {
+        "title": "토스뱅크, ‘보이스피싱 피해 예방 공로’ 금융감독원장상 수상",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261210/135174785/1"
+      },
+      {
+        "title": "신한라이프, 허위 장기요양등급 보험사기 적발로 금감원장상",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261210000167"
+      }
+    ]
+  },
+  {
+    "slug": "t-e1d4023fbb",
+    "category": "실시간 급상승",
+    "keyword": "경제",
+    "traffic": "5000+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "“미 FOMC 예상보다 매파적”…내년 1월 추가 인상 가능성 커져",
+        "source": "한겨레",
+        "url": "https://www.hani.co.kr/arti/economy/economy_general/1291341.html"
+      },
+      {
+        "title": "건들락 \"신용악화 전형적 징후\"…연준 매파 기조 속 차환 불능 경고",
+        "source": "연합인포맥스",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448948"
+      },
+      {
+        "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+        "source": "네이버페이 머니스토리",
+        "url": "https://story.pay.naver.com/content/4179"
+      }
+    ]
+  },
+  {
+    "slug": "t-c5dda4bd58",
+    "category": "실시간 급상승",
+    "keyword": "광나루 역",
+    "traffic": "10000+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "[속보]서울 지하철 5호선 광나루역 화재로 열차 운행 정지",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/policy/2026/12/10/2026121008315192135"
+      },
+      {
+        "title": "출근길 5호선 선로에 연기…군자~강동 1시간 만에 운행 재개",
+        "source": "JTBC",
+        "url": "https://news.jtbc.co.kr/article/NB12332253"
+      },
+      {
+        "title": "[속보] 5호선 지하철 군자∼강동역 양방향 운행 중단",
+        "source": "연합뉴스TV",
+        "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210090052WID"
+      }
+    ]
+  },
+  {
+    "slug": "t-0b4154bb7a",
+    "category": "실시간 급상승",
+    "keyword": "법안",
+    "traffic": "1000+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "대법원장의 ‘비상계엄’ 무대응, 비난할 일인가?",
+        "source": "법률신문",
+        "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230695"
+      }
+    ]
+  },
+  {
+    "slug": "t-55f041206b",
+    "category": "실시간 급상승",
+    "keyword": "크래프톤",
+    "traffic": "100+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "[체험기] 챗GPT에 하던 질문, 크래프톤 '라온-1 미니'에 해봤다",
+        "source": "데일리안",
+        "url": "https://www.dailian.co.kr/news/view/1724667/%EC%B2%B4%ED%97%98%EA%B8%B0-%EC%B1%97GPT-%ED%95%98%EB%8D%98-%EC%A7%88%EB%AC%B8-%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4-2026"
+      },
+      {
+        "title": "게임 경계 허무는 크래프톤…AI부터 영상 콘텐츠까지 '파격 확장'",
+        "source": "SR타임스",
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=219776"
+      },
+      {
+        "title": "데이터센터 짓는 크래프톤, NHN과 '동맹'일까 '경쟁'일까",
+        "source": "비즈워치",
+        "url": "https://news.bizwatch.co.kr/article/mobile/2026/12/02/0024"
+      }
+    ]
+  },
+  {
+    "slug": "t-38413d5af4",
+    "category": "실시간 급상승",
+    "keyword": "장종훈",
+    "traffic": "200+",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "프로야구 한화, 2027년 코치진 구성 완료…강인권 1군 수석코치",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261209087700007"
+      },
+      {
+        "title": "한화, 류지현 사단 세팅 끝...2027년 날아오를 일만 남았다",
+        "source": "서울신문",
+        "url": "https://www.seoul.co.kr/news/sport/baseball/2026/12/09/20261209500111"
+      },
+      {
+        "title": "LG 출신 코치 또 한화로 간다, '영구결번 레전드'도 합류…KS 진출→9위 추락→감독 교체한 한화, 2027 코치진 확정",
+        "source": "SPOTV NEWS",
+        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024397"
+      }
+    ]
+  },
+  {
+    "slug": "n-8be1d1e9f6",
+    "category": "경제·증시 브리핑",
+    "keyword": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+        "source": "네이버페이 머니스토리",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-f6011838a5",
+    "category": "경제·증시 브리핑",
+    "keyword": "이 대통령 “강남 등 집값 하락 확산…변동성 극심은 투기적 요소 때문”",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "이 대통령 “강남 등 집값 하락 확산…변동성 극심은 투기적 요소 때문”",
+        "source": "경향신문",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zWHVfcFFBclVqVjJBQWhZOWRQZ2c4WEVISlk1eFc4TWxJOFduVm9oZFZ5cnFyeVVtUlcwZXg3c1h2MUZtWkh2VHdyX0lLb3JNRGROc1VFQXhKZw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-0a7fa7724b",
+    "category": "경제·증시 브리핑",
+    "keyword": "“숨만 쉬어도 매달 400만원”…강남도 아닌데 고가 월세 계약 ‘급증’",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "“숨만 쉬어도 매달 400만원”…강남도 아닌데 고가 월세 계약 ‘급증’",
+        "source": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGYkdHaTRDNzFqRHd3b3k4eEpEekZ2UU9JTDlLVlMweXBJeE5FX2ludmFaZVhUNXNVOFU1UV9iRFBHUy1BVXZiRlczOHpXRWZ1MGdQd2E2NjU?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-001b177d22",
+    "category": "경제·증시 브리핑",
+    "keyword": "이형일 \"증안펀드 가동 준비 차질없이 진행…이상징후시 즉각 대응\"(종합)",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "이형일 \"증안펀드 가동 준비 차질없이 진행…이상징후시 즉각 대응\"(종합)",
+        "source": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaV0p0YkpvbDM0dWJjNjdGZUQ1S181QnR6aFhhZUIyNW12V1JWdmZYVkFxRFREeWY4amdRdWxMajVWOVJER0Zoajd1NWszNlM5aVZhUjJ0TTZzV3JMVVV0WXZOQmRFUDZSQlotcmotZmM?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-3e2198d7fb",
+    "category": "IT·테크 브리핑",
+    "keyword": "젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수",
+        "source": "한겨레",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-bd219b41b7",
+    "category": "IT·테크 브리핑",
+    "keyword": "삼성전자·SK하이닉스·마이크론, CES 2027 총출동… “HBM 다음 격전지는",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "삼성전자·SK하이닉스·마이크론, CES 2027 총출동… “HBM 다음 격전지는 AI 서버 메모리“",
+        "source": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeXFLeFRNZ2hZODNGTF9OQnR2WWoxdzVTN1loRlI0WHVQN3FaZW1mT3pMZnltSnFsb25qa01wSzEtR3B3VTJXQThmT3lXVVg3UXJBNHNCLU5qWUhSUUNiSkNjeXEtbGtYOExyRl9sWkpCdWQxc0tYbHFVWVJPM1JXX2VR0gGWAUFVX3lxTE9FbUZnV00tbFluUXdseXdWNzdsVnlEMXcwb2x5TENTQUNvQkhBWEFKeUVRTHo2NFptRkNnNm4tc21ScUZROWtfZ0lvVXB5WjdwX0xwdm0ySWRmZ0JXSlFMTEEyYU1EWVZrRHFVRk1Xb2hoUk5XV18wNjJWVFVTVHJTeHZBbEszU2xSc3o0a2pvYXU0dndNUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-c9f6e9eaee",
+    "category": "IT·테크 브리핑",
+    "keyword": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
+        "source": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhRS11LXNuZEIxQ1ZPM3Y1S3ZteDFaMl9ZVUJ4TS1VcjJOQk9La0pobEhyNWJ1SjMteU5tWFY2V1VVZkVjMGhlbDZvRnduNC13RjlPY2NtdlZPUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-2481146ddf",
+    "category": "IT·테크 브리핑",
+    "keyword": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
+    "traffic": "주요 이슈",
+    "date": "2026-12-10",
+    "updated": "2026-12-10 11:56 KST",
+    "news": [
+      {
+        "title": "“반도체 다음은 이 직업이?”…‘AI 데이터센터 붐’에 귀해진 기술자들",
+        "source": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FNTItcUJMdGtKSnhTR0M3NXpzTjFpWVdla29PdmJpOGY2VDM2TWUxa1dEMzF2SVhBaWxBZVVTSENXcmJIajl3RGFkN3M2LWlOZXc?oc=5"
+      }
+    ]
+  },
+  {
     "slug": "t-45debadb18",
     "category": "실시간 급상승",
     "keyword": "아리엘 후라도",
@@ -1471,376 +1831,6 @@
         "title": "젠슨 황 또 짐 싼다?…20년 만에 벌어진 일에 서학개미 '초긴장'",
         "source": "한국경제",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKbGg4V2FWcElHbHJMUDVMS2xtVFExbDlDdjMyVFdpNXBydGxWM1lHYmZZTC1NRUs3RHlZZ1otdTQzcU9tUk4yNXE2U2NNdmxEblZQbVVtSzZmUQ?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "t-e3fc91d997",
-    "category": "실시간 급상승",
-    "keyword": "베스트셀러",
-    "traffic": "100+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "올해 소설이 대세…베스트셀러 10위권 중 최초 8권",
-        "source": "한겨레",
-        "url": "https://www.hani.co.kr/arti/culture/book/1290820.html"
-      },
-      {
-        "title": "'프로젝트 헤일메리', 올해 교보 베스트셀러 '1위'",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261207_0003898250"
-      },
-      {
-        "title": "올해 서점가는 ‘소설 천하’…베스트셀러 10위권 내 8종이 소설",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612071122001"
-      }
-    ]
-  },
-  {
-    "slug": "t-f75de501b4",
-    "category": "실시간 급상승",
-    "keyword": "박건우",
-    "traffic": "200+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "4년 195억… 21년전 ‘삼성 시구’ 꼬마, 역대 최고액 기록 던지다",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Sports/article/all/20261207/135152003/2"
-      },
-      {
-        "title": "투수 역대 최고 계약‥\"나는 푸른 피의 에이스\"",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871412_37012.html"
-      },
-      {
-        "title": "‘낭만 야구’ 살아있었다… ‘푸른 피의 에이스’ 원태인, 삼성 라이온즈와 FA 계약 체결",
-        "source": "영남일보",
-        "url": "https://www.yeongnam.com/web/view.php?key=20261206025294841"
-      }
-    ]
-  },
-  {
-    "slug": "t-610d8a3144",
-    "category": "실시간 급상승",
-    "keyword": "모두 의 ai",
-    "traffic": "200+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "모두의 AI - 영상 | 멀티미디어",
-        "source": "대한민국 정책브리핑",
-        "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977384&pWise=sub&pWiseSub=R4"
-      },
-      {
-        "title": "KTX 예매를 무기로 이용자 확보하나...‘모두의 AI’ 특혜 논란",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/tech_it/2026/12/07/RUYFN4Z7TRCALPLJPC33FHKYNY/"
-      },
-      {
-        "title": "8일 후 나오는 '모두의 AI'…챗GPT·피클에 도전장",
-        "source": "뉴스1",
-        "url": "https://www.news1.kr/it-science/internet-platform/6376925"
-      }
-    ]
-  },
-  {
-    "slug": "t-832a6d2792",
-    "category": "실시간 급상승",
-    "keyword": "코디 폰세",
-    "traffic": "200+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "\"실망스러웠다, 폰세가 일찍 다치면서…\" 충격의 꼴찌 추락, 자신만만했던 토론토 투수코치 '괴로움 토로'",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/sports/2026/12/06/202612051619771691O"
-      },
-      {
-        "title": "토론토 워커 코치 “폰세 부상 실망스러웠다”…선발진 악재 토로 : 스포츠",
-        "source": "재경일보",
-        "url": "https://news.jkn.co.kr/post/1149561"
-      },
-      {
-        "title": "폰세의 재림인가…한화 154km 새 외국인 에이스에 \"가치 끌어올리면 ML 컴백도 가능하다\" 美 전망",
-        "source": "SPOTV NEWS",
-        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023789"
-      }
-    ]
-  },
-  {
-    "slug": "t-4f9ef9ed0f",
-    "category": "실시간 급상승",
-    "keyword": "땅집고",
-    "traffic": "5000+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "신사동 텅텅 빈 빌딩 바로 옆에 '100억 꼬마 빌딩' 지은 국민배우",
-        "source": "땅집고",
-        "url": "https://realty.chosun.com/site/data/html_dir/2026/12/05/2026120500543.html"
-      },
-      {
-        "title": "74억 주고 샀는데 1년 만에 허물었다…차태현이 벌인 일 [집코노미-핫!부동산]",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202611307819H"
-      },
-      {
-        "title": "차태현 측, 신사동 74억 주택 자리에 5층 빌딩 신축…조인성과 세운 회사는 4층 사용 [Oh!쎈 이슈]",
-        "source": "OSEN",
-        "url": "https://www.osen.co.kr/article/G1112916768"
-      }
-    ]
-  },
-  {
-    "slug": "t-65738af1c1",
-    "category": "실시간 급상승",
-    "keyword": "군사작전",
-    "traffic": "500+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "백악관 새 대변인 \"트럼프, 北과 팔씨름처럼 '對언론투사' 원해\"",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/news/2026/world/article/6871364_36925.html"
-      },
-      {
-        "title": "‘시그널 게이트’ 경질됐던 왈츠, 백악관 대변인에[지금, 이 사람]",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Inter/article/all/20261206/135152129/2"
-      },
-      {
-        "title": "안보보좌관 지낸 유엔 美대사, 트럼프의 ‘입’으로 백악관 복귀",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/international/international_general/2026/12/07/SJICKWWA45A5NFGT2QDYWOQZ5M/"
-      }
-    ]
-  },
-  {
-    "slug": "t-d99aebc699",
-    "category": "실시간 급상승",
-    "keyword": "오러클린",
-    "traffic": "1000+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "[오피셜]오러클린, 다시 삼성으로…아시아쿼터 20만 달러 계약",
-        "source": "스포츠경향",
-        "url": "https://sports.khan.co.kr/article/202612071438003"
-      },
-      {
-        "title": "프로야구 삼성, 좌완 오러클린과 아시아 쿼터로 재영입",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261207107500007"
-      },
-      {
-        "title": "부상대체선수로 활약한 오러클린, 삼성 아시아쿼터로 돌아왔다…20만 달러 계약 [공식 발표]",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/sports/2026/12/07/202612071430774843O"
-      }
-    ]
-  },
-  {
-    "slug": "t-5d57722f47",
-    "category": "실시간 급상승",
-    "keyword": "지승현",
-    "traffic": "500+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "장나라·김혜윤 손잡자 터졌다…‘굿파트너2’, 14.6% 자체 최고 시청률 경신",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/broadcasting-service/12226969"
-      },
-      {
-        "title": "‘국민 불륜남’ 지승현, 또 고개 숙였다…“오늘부터 모든 활동 중단”",
-        "source": "스포츠동아",
-        "url": "https://sports.donga.com/ent/article/all/20261207/135154793/1"
-      },
-      {
-        "title": "‘굿파트너2’ 지승현, 2번째 이혼 앞두고 “죄송합니다”…장나라 “안 돼, 돌아가” 일침",
-        "source": "스포츠경향",
-        "url": "https://sports.khan.co.kr/article/202612061636003"
-      }
-    ]
-  },
-  {
-    "slug": "t-beece432c3",
-    "category": "실시간 급상승",
-    "keyword": "디 에이치 반포 124",
-    "traffic": "200+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "서울 집값 꺾였는데…'30억 로또' 반포124 청약 열기 이어질까",
-        "source": "마켓인",
-        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02650246645676224"
-      },
-      {
-        "title": "분상제 아파트 평당 1억 육박…서민 울고 자산가만 웃는다",
-        "source": "뉴스핌",
-        "url": "https://www.newspim.com/news/view/20261207000932"
-      },
-      {
-        "title": "분양가 이견에 일정 밀린 ‘디에이치 반포124’…3.3㎡당 9768만원 분상제 역대 최고가",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Economy/article/all/20261207/135154631/1"
-      }
-    ]
-  },
-  {
-    "slug": "t-a4b036b208",
-    "category": "실시간 급상승",
-    "keyword": "김보민",
-    "traffic": "5000+",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "'2026 한국아나운서대상'에 김보민 KBS 아나운서",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261207053500005"
-      },
-      {
-        "title": "김보민, ♥김남일과 결혼 20주년 ‘겹경사’‥2026 한국아나운서대상 수상",
-        "source": "뉴스엔",
-        "url": "https://m.newsen.com/news_view.php?uid=202612071529166710"
-      },
-      {
-        "title": "23년차 김보민, '2026 한국아나운서대상' 영예의 대상",
-        "source": "조이뉴스24",
-        "url": "https://www.joynews24.com/view/2034697"
-      }
-    ]
-  },
-  {
-    "slug": "n-52238904df",
-    "category": "경제·증시 브리핑",
-    "keyword": "LG엔솔, 사이버 공격에 전 세계 생산 전면중단…피해 규모 미공개",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "LG엔솔, 사이버 공격에 전 세계 생산 전면중단…피해 규모 미공개",
-        "source": "한겨레",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwTEN0VjJQVnNQMmRjaXkxd1BLNVRGMkRrZXI5VWJEbEVjdnRTcVAyNFpOTjZmVGFMWEJhSUc5S0s1Z3U4TjhUbmdJdWpsVWhQdG1oVTZFaDNxQW11Z0xGVlk5ZzJwVk5xNXc?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-aa96737554",
-    "category": "경제·증시 브리핑",
-    "keyword": "[증시-마감] 코스피, 외인 '팔자'에 뒷걸음질…0.34% 하락",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "[증시-마감] 코스피, 외인 '팔자'에 뒷걸음질…0.34% 하락",
-        "source": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSm9GcDNvSHI2dmFZVmVQZHVlSGk2cFZTVUFxcTJhbDhHTmVfZEkxQnpXclVBY09DdW9qRFBpbWYxZG9yUGkzbUVXb2pORm9zNkpGSTZ6dDRsX1VGSkQtdmRYc0lYZjlWMUdNNERsaWs?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-8dfd6557d1",
-    "category": "경제·증시 브리핑",
-    "keyword": "美 빅테크 \"양자내성암호 도입해야\"… 삼성SDS, 9%대 ↑",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "美 빅테크 \"양자내성암호 도입해야\"… 삼성SDS, 9%대 ↑",
-        "source": "머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWl9iOFdVcExvaUhpSVRaOU9Cd1VqTVVOSGRoSUFWSVZmWDM3WDdYaGZ1a1FGbGhQRnU2QkE1RGZFc0l1NmdHSmdIS3FaRXZzWkk5VmhPOUpiV1d0eFZCQjZNbi13eGxm0gFuQVVfeXFMTXFNTWkzaGpyYVJ4UGhxcGl0TGpzVHB2MG5kbUtRYkdHQkNtNHBIR1pSMUQ0VlRpemRzTHpDamt3MHhEclJqeWNLVkZ4LWFpVlhzNmNvN3JfYmJ4QXItVXZseGJ6SmpnX1U4NnRwcmc?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-6be8d241a5",
-    "category": "경제·증시 브리핑",
-    "keyword": "엔비디아 대만 직원, AI 서버 74대 中 밀수출하다 적발‥부당 이익 279억 ",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "엔비디아 대만 직원, AI 서버 74대 中 밀수출하다 적발‥부당 이익 279억 원",
-        "source": "MBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZM0U4ODhyUVBMVzdmMnpWVG11bkZaOGNNaHZ3ZjI5eHRKM2FXbTN4ZkNlQ2UtTFVvMHNSekZKaXJwbVFjSWdIb2VqdTFwTWluYm9qMXh1N2Npb1NfbVY1eVRMQjJBMjZPXzlEUzV6V205SEV20gF0QVVfeXFMUDN2WVN6RHBXM0NOcU9NMWxHazRhUGhna05qVTVxOXFvcGtoZ0IyS190akZfUlhRVWpPTWJ3NzdhQlkxLWdvcGJiUjZUWW1ZZkZpWFFxTGRVM3J2MzBNSUV4R0FCd1I3OVNReDljZkNVTEh5bFM?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-dc47188673",
-    "category": "IT·테크 브리핑",
-    "keyword": "LG엔솔 사이버공격 받아... 대기업 사상 첫 생산중단",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "LG엔솔 사이버공격 받아... 대기업 사상 첫 생산중단",
-        "source": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2p1Q25NN0l3Z1p0VHUzMXdwbFlzOWJsYXBTbVdwOHNQakFvVGFTUGtQa2VSWEs5SzB2VTdoQ1VsV0dvUkotRnotV3U1dEtKbEtjNTk4U1c3b3FmVzU4TEFRVHZveEt4MkVoNWEtVDY2REI4cmJIazNWeEJ2WFFERXNJX3B6U3ZoMTlmZUFOUQ?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-188a2db7ae",
-    "category": "IT·테크 브리핑",
-    "keyword": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
-        "source": "동아일보",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03ejJUSVIxd0cyV2RINDNkMnVRbS1POHotZjNvZGxWclUzczNzVFAwYndUMWMycklsQlRqa01WM20yenRpbFZKeWU5LVV6VjQtek1mZTJyZ21adnBHdHJ2b2JHaVkta3JvTWpwb0hqOU53eUJXc0HSAWZBVV95cUxQVE5XalN5ZkhDWlhQTEJaNV9DYVViMnBucE9TLWR2REJINE5pRWxpNVVMNWJ5cXRvdGxoaTF2YVBPeDZBMXVGNmJEOXVRcUtuUktJcDFCelMxc1N5N2pGQzhTSU1YS0E?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-90cc2060a5",
-    "category": "IT·테크 브리핑",
-    "keyword": "“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데",
-        "source": "매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOEFSTGI1dU9OZmp3bFJ2Z1BpTFlRcy0wX2M3Y1R6UlV0cWhOWHlEVTl1TnZTQzN1U2xXVGVNZU5GQWl3NjU4VnNfUTZKV2gwREE?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-5777c767fc",
-    "category": "IT·테크 브리핑",
-    "keyword": "中, 방탄복 입고 포복하는 로봇 병사 공개… ‘드론 항모’도 곧 취역",
-    "traffic": "주요 이슈",
-    "date": "2026-12-07",
-    "updated": "2026-12-07 16:57 KST",
-    "news": [
-      {
-        "title": "中, 방탄복 입고 포복하는 로봇 병사 공개… ‘드론 항모’도 곧 취역",
-        "source": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTVNFSW1NWUNtZlh6RlZJYVhsanhxd0tLbWdlS1JTekF0TWdIb0NUMzJmb0tIZ3J4Rm0wc01nN0hwZ1lRekZZbERJLXFsMlBkUHpVWDdPMmFhZDM2NHZuMDBVVTR2dVUzR09pZ1hZRExQV3hjZjhTQWNHcTluUjJXZmFEeXhlekJGQ05pUDFFSTVwSFlEOUNSa1lTSkU5UQ?oc=5"
       }
     ]
   }
