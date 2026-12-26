@@ -1,5 +1,270 @@
 [
   {
+    "slug": "t-70bb851966",
+    "category": "실시간 급상승",
+    "keyword": "음악회",
+    "traffic": "100+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "베토벤으로 채우는 1년…울산시향의 2027년 공연[울산톡톡]",
+        "source": "서울경제",
+        "url": "https://www.sedaily.com/article/20130555"
+      },
+      {
+        "title": "왈츠부터 국악까지…골라 즐기는 신년음악회",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612249873i"
+      },
+      {
+        "title": "“포옹하라, 만인이여”…세밑에 울려 퍼지는 ‘환희의 송가’",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8746641"
+      }
+    ]
+  },
+  {
+    "slug": "t-2e331eaa8c",
+    "category": "실시간 급상승",
+    "keyword": "야구",
+    "traffic": "5000+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "\"미국서 야구 다시 배웠다… 이대로 끝내고 싶지 않아\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-baseball/2026/12/26/LYU4QFCKL5HUTAPSVCBRW5MCDU/"
+      },
+      {
+        "title": "'김혜성 경쟁자 왔다' 다저스, 토로 마이너 계약…빅리그 오르면 120만달러",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=854810"
+      },
+      {
+        "title": "‘전체 2순위 출신’ 외야수 커스타드, 다저스와 마이너 계약",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/sports/12242129"
+      }
+    ]
+  },
+  {
+    "slug": "t-48b9d60e4e",
+    "category": "실시간 급상승",
+    "keyword": "대한민국 축구 국가대표팀",
+    "traffic": "200+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴한 요렌테 \"A매치 휴식기가 정말 큰 도움...예전에는 훈련할 시간도 없었다\"",
+        "source": "인터풋볼",
+        "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428"
+      },
+      {
+        "title": "\"아틀레티코서 450경기 뛰고 은퇴하고 싶다\" 이강인 동료 깜짝 고백…계약 만료 6개월 앞둔 베테랑 미친 충성심",
+        "source": "포포투",
+        "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102636"
+      },
+      {
+        "title": "\"한국과 경기해 봐야 일본만 손해\" 충격적인 日 축구팬들의 오만함... 모레노 전쟁기념관 방문에도 망언",
+        "source": "OSEN",
+        "url": "https://www.osen.co.kr/article/G1112927023"
+      }
+    ]
+  },
+  {
+    "slug": "t-49c7a6a649",
+    "category": "실시간 급상승",
+    "keyword": "인공지능",
+    "traffic": "500+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612252526i"
+      },
+      {
+        "title": "‘거부권→서명’ 돌아선 트럼프…“세부사항은 대통령에게”",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8748565"
+      },
+      {
+        "title": "반도체 죄는 美, 희토류 쥔 中… 무역휴전 살얼음",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Inter/article/all/20261226/135268349/2"
+      }
+    ]
+  },
+  {
+    "slug": "t-8dcc91293f",
+    "category": "실시간 급상승",
+    "keyword": "신동엽",
+    "traffic": "1000+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "관록의 김종민·전현무vs패기의 박서진..KBS 연예대상, 오늘(26일) 진검승부 [Oh!쎈 이슈]",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GI4DKZLFGRRTSZRVGVTGENZZGI/"
+      },
+      {
+        "title": "전현무·신동엽·김숙·김영희 대상 경쟁…‘2026 KBS 연예대상’ 오늘 개최 [돌파구]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/broadcasting-service/12243120"
+      },
+      {
+        "title": "이찬원, KBS 연예대상 초청장 공개…40주년 시상식 참석 예고",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=854944"
+      }
+    ]
+  },
+  {
+    "slug": "t-1474ac98ac",
+    "category": "실시간 급상승",
+    "keyword": "오은영",
+    "traffic": "5000+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261225_0003924118"
+      },
+      {
+        "title": "'19kg 감량' 오은영, 사자머리 탈출→네티즌 \"못 알아보겠다\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MUYDCNLFMEYWGZDGGAYWIYRRGM/"
+      },
+      {
+        "title": "마스크 써도 다 알아본다던 오은영, 19㎏ 빼고 사자머리까지 가리니 “오프라 윈프리인 줄”",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/entertain/12243095"
+      }
+    ]
+  },
+  {
+    "slug": "t-352b083c4e",
+    "category": "실시간 급상승",
+    "keyword": "드라마",
+    "traffic": "10000+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855111"
+      },
+      {
+        "title": "[오늘 이 웹툰] 20대 얼굴을 한 70대 여인, 의문의 초상화…'현혹'",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612231737593476"
+      },
+      {
+        "title": "[문화연예 플러스] 수지·김선호에 홀리다‥'현혹' 예고편 48시간 만에 천만 뷰",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002844_37012.html"
+      }
+    ]
+  },
+  {
+    "slug": "t-2943bd4125",
+    "category": "실시간 급상승",
+    "keyword": "헌법",
+    "traffic": "200+",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "\"주 2~3회 집중심리\"‥본격 심리 앞두고 신경전",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003255_37012.html"
+      }
+    ]
+  },
+  {
+    "slug": "n-9ced1f675f",
+    "category": "경제·증시 브리핑",
+    "keyword": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까",
+    "traffic": "주요 이슈",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까",
+        "source": "매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VS0NKY2w4OVFrQWZPdG92SkJjM2dENGVVRHJyU2xaT2N3MXVfQTlybUpqM1Y2d05GbENCODZwcmNtQ0ZsanQ5cGN1RThSVk0xelE?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-4a851ae4e0",
+    "category": "경제·증시 브리핑",
+    "keyword": "트럼프 ‘대중 반도체 수출통제법’ 서명 예고…중국 “반드시 반격” 다짐",
+    "traffic": "주요 이슈",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "트럼프 ‘대중 반도체 수출통제법’ 서명 예고…중국 “반드시 반격” 다짐",
+        "source": "한겨레",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Udkk4elF0V0RUUG1UT1FkNzRYa3Q2S3BGcE4xTWt1VmZvLVZCOWlqS2VCQ0pVWDJiQ2cySlZud2ZNYjJwUERmcldHY2ZBQTllNG1CNml4LW11aVBNZ2QyaldhSUdfbGFxYnZqRjBVOA?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-9fb6eaa006",
+    "category": "경제·증시 브리핑",
+    "keyword": "카드론 금리 좁혀지자 고신용자 부담 커졌다",
+    "traffic": "주요 이슈",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "카드론 금리 좁혀지자 고신용자 부담 커졌다",
+        "source": "재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JdG5WTjZ1OV9ZbWZTcVhkRHREUEd2eWh5bGs5WldwUEQ0MWwyQjgtZTlfZGdsU20yNVVaUDVLcThwYVFON3JfWkNQcw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-0dd168fdf3",
+    "category": "IT·테크 브리핑",
+    "keyword": "“집까지 보낼테니 알아서 받으세요”…테슬라 자율주행 사이버캡, 개인에 첫 판매",
+    "traffic": "주요 이슈",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "“집까지 보낼테니 알아서 받으세요”…테슬라 자율주행 사이버캡, 개인에 첫 판매",
+        "source": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iYU5HSHZjV013QTZCWTd3UGlmLXFVNXlvZGw4M2NqWl9HanFtTzRsbVVWQWM1TFE3dVYwTTdhV0szODExWk1oMEwzbVdMdw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-88c0976bbb",
+    "category": "IT·테크 브리핑",
+    "keyword": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+    "traffic": "주요 이슈",
+    "date": "2026-12-26",
+    "updated": "2026-12-26 10:06 KST",
+    "news": [
+      {
+        "title": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+        "source": "이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDBoeDQyOWhnYnEzcWtLUDc4ZnZTUzJMLUp0Yk9CSFhFbmtObzFrcXRjWTZlT3NTRDNrdzNncG9rbEwzdmE2ekprOGVMQlFwVlFiaFV0dFk0aTdLRllEN0IzRE15elgyTUh6R000dEZrMmZhb1pyRTRiTEEtSDVzcQ?oc=5"
+      }
+    ]
+  },
+  {
     "slug": "t-8322a354e8",
     "category": "실시간 급상승",
     "keyword": "삼성전기",
@@ -1576,301 +1841,6 @@
         "title": "‘한밤 소집’ 25일 만에 이해욱 DL 회장 이사회서 사과",
         "source": "KBS 뉴스",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15aGZERnNJMmVhMnBnZjBMYmtiS0hpRUlYWWlVMkY1dldadFZYUENmYUFxWnlOM2lnc3Ytb1Z4TnBxTFZzRFNmNTFxdEdFY1k2T0tYaDVwSE1QUmc?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-ef1ada3599",
-    "category": "IT·테크 브리핑",
-    "keyword": "비트코인 상승세 타나…“4년 주기론 맞았다”",
-    "traffic": "주요 이슈",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 19:12 KST",
-    "news": [
-      {
-        "title": "비트코인 상승세 타나…“4년 주기론 맞았다”",
-        "source": "이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNamhhTDdoWWU0eXRVWU5GQnZRd2JQd2ZNUzZGcWlJb0ZGcGFSYmQ1Q2o3SjdXY25HVUlLeVh2QXlzcDQ5UGZUcFBUZTgzX0t1OG1UaTdlODI1OEh6ZjhsRDZOVk03UXFJZmNkTFJHS2R4TllDdlJSekw5aTUtOWh3Sw?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-aa0e13ae25",
-    "category": "IT·테크 브리핑",
-    "keyword": "\"갤레기 써요?\" 놀림받았는데…아이폰 쓰는 20대 '깜짝 고백' [뒤집힌 폰심①",
-    "traffic": "주요 이슈",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 19:12 KST",
-    "news": [
-      {
-        "title": "\"갤레기 써요?\" 놀림받았는데…아이폰 쓰는 20대 '깜짝 고백' [뒤집힌 폰심①]",
-        "source": "한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HWjhTa1VPVVJLd3hHYjIzb2dUcU0yN3NDUXNOZ1BmWEdTdGROZHV2NTRXb2ctazU2ejBDcVE3dTRqYTM2alRkWDEzV3I1QTVmcEVZLUtxWTdvZw?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "t-c07b786e9f",
-    "category": "실시간 급상승",
-    "keyword": "제논",
-    "traffic": "100+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 28% 상승(종합)",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261223079851008"
-      },
-      {
-        "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 170%대 상승",
-        "source": "에너지경제신문",
-        "url": "https://www.ekn.kr/web/view.php?key=20261224020487690"
-      },
-      {
-        "title": "'생성형 AI 솔루션 전문' 제논, 코스닥 데뷔",
-        "source": "마켓인",
-        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01804006645681800"
-      }
-    ]
-  },
-  {
-    "slug": "t-87d41972d0",
-    "category": "실시간 급상승",
-    "keyword": "하나은행",
-    "traffic": "200+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "하나금융, 포용금융 조직 강화…미래사업 등 ‘3총괄 체계’로 재편",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Economy/article/all/20261223/135258685/1"
-      },
-      {
-        "title": "[인사] 하나증권",
-        "source": "이투데이",
-        "url": "https://www.etoday.co.kr/news/view/2664988"
-      },
-      {
-        "title": "[the수다] 달라진 은행장 승계 공식, 차세대 금융 적임자 찾아 '혁신 vs 파격'",
-        "source": "네이버 프리미엄콘텐츠",
-        "url": "https://contents.premium.naver.com/thebell/stock/contents/261222112508015mp"
-      }
-    ]
-  },
-  {
-    "slug": "t-8f24931a9d",
-    "category": "실시간 급상승",
-    "keyword": "김민수",
-    "traffic": "200+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "'2경기 연속골' 레인저스 김민수 향한 사령탑의 극찬...\"노력에 대한 보상 받고 있다\"",
-        "source": "뉴스핌",
-        "url": "https://www.newspim.com/news/view/20261224000175"
-      },
-      {
-        "title": "'혈 뚫린' 김민수·황희찬‥나란히 2경기 연속골",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002178_37004.html"
-      },
-      {
-        "title": "모레노호 측면 신구 경쟁 '후끈'",
-        "source": "아주경제",
-        "url": "https://www.ajunews.com/view/20261222044327529"
-      }
-    ]
-  },
-  {
-    "slug": "t-4ea4a1a576",
-    "category": "실시간 급상승",
-    "keyword": "인천국제공항",
-    "traffic": "500+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "대한항공, 내년 2∼3월 인천∼기타큐슈 직항편 운항",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261223055500003"
-      },
-      {
-        "title": "일본 찾는 한국인 연간 1100만 명 육박…대한항공, 히로시마 이어 기타큐슈 취항",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Economy/article/all/20261223/135254740/1"
-      },
-      {
-        "title": "대한항공, 인천~히로시마 신규 취항…인천공항 2터미널서 기념 행사 열어",
-        "source": "경기일보",
-        "url": "https://www.kyeonggi.com/article/20261223580289"
-      }
-    ]
-  },
-  {
-    "slug": "t-3069881d2a",
-    "category": "실시간 급상승",
-    "keyword": "루닛",
-    "traffic": "200+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
-        "source": "이데일리",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257"
-      },
-      {
-        "title": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/stock/stock_general/2026/12/24/NDM3ZGHUPZBR3PFPCUKESXX2TA/"
-      },
-      {
-        "title": "[특징주] 루닛, 경영진 약 310억원 규모 지분 매각 추진…약세",
-        "source": "에너지경제신문",
-        "url": "https://www.ekn.kr/web/view.php?key=20261224022337722"
-      }
-    ]
-  },
-  {
-    "slug": "t-7bb7f0cbf5",
-    "category": "실시간 급상승",
-    "keyword": "배재대",
-    "traffic": "100+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "배재대 앵커사업단, ‘스포츠 격차 해소를 통한 지역 상생 방안 모색’ 심포지움 개최",
-        "source": "충청투데이",
-        "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242777"
-      },
-      {
-        "title": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261223_0003920754"
-      },
-      {
-        "title": "배재대, 글로벌 캡스톤디자인 논문 경진대회 등 개최",
-        "source": "금강일보",
-        "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201388"
-      }
-    ]
-  },
-  {
-    "slug": "t-75fec2f53f",
-    "category": "실시간 급상승",
-    "keyword": "크리스마스 캐롤",
-    "traffic": "200+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "[김도훈의 엑스레이] [152] 지겹다, 머라이어 캐리",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/opinion/specialist_column/2026/12/22/DUVHVP3Q2BBQFJYXHY5G3OUQJA/"
-      },
-      {
-        "title": "캐럴로 물든 美 빌보드…머라이어 캐리 등 1∼29위 휩쓸어",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261223055600005"
-      },
-      {
-        "title": "[임진모의 대중음악 열전] 크리스마스이브와 캐럴",
-        "source": "경기일보",
-        "url": "https://www.kyeonggi.com/article/20261222580023"
-      }
-    ]
-  },
-  {
-    "slug": "t-aa780b4617",
-    "category": "실시간 급상승",
-    "keyword": "중앙대",
-    "traffic": "200+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "“이 대통령, 안녕하신가” 외친 중앙대 학생 징계 검토?…총학생회 “사실 아냐”",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/society/12241545"
-      },
-      {
-        "title": "\"이재명 장남, 카리나에 무릎 꿇어\"...항의 빗발에 중앙대 총학, 결국",
-        "source": "이데일리",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=05336566645681472&mediaCodeNo=257"
-      },
-      {
-        "title": "중앙대 학생총회서 이런 말 \"이재명 장남, 카리나에 무릎 꿇어\"…중앙대 항의전화",
-        "source": "JTBC",
-        "url": "https://news.jtbc.co.kr/article/NB12334430"
-      }
-    ]
-  },
-  {
-    "slug": "t-67c1902e0e",
-    "category": "실시간 급상승",
-    "keyword": "netflix",
-    "traffic": "100+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "Netflix's Nemesis: Four Cast Members To Exit Ahead Of Season 2 — Find Out Who",
-        "source": "TVLine",
-        "url": "https://www.tvline.com/2355970/nemesis-domenick-lombardozzi-gabrielle-dennis-ariana-guerra-cedric-joe-leaving-season-2-netflix/"
-      },
-      {
-        "title": "Netflix's Hit Crime Drama Loses 4 Stars Following Season 2 Budget Cuts",
-        "source": "Comic Book Resources",
-        "url": "https://www.cbr.com/netflix-crime-drama-nemesis-loses-4-stars-following-season-2-budget-cuts/"
-      },
-      {
-        "title": "Netflix Drama ‘Nemesis' Hit With Cast Shakeup Ahead of Season 2",
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/netflix-drama-nemesis-hit-cast-224030996.html"
-      }
-    ]
-  },
-  {
-    "slug": "t-d3ab4960b0",
-    "category": "실시간 급상승",
-    "keyword": "웨이브",
-    "traffic": "100+",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "‘연애남매2’부터 ‘무한상사’까지…웨이브, 크리스마스·연말 추천작 공개",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/hot-issues/12240739"
-      },
-      {
-        "title": "크리스마스 연휴, 이불 밖은 '진짜 위험해!'…안방에서 뭐볼까?",
-        "source": "노컷뉴스",
-        "url": "https://www.nocutnews.co.kr/news/6626298"
-      },
-      {
-        "title": "단 10회 분량으로 전체 시청시간 3위…저력 보여준 한국 예능",
-        "source": "위키트리",
-        "url": "https://www.wikitree.co.kr/articles/1184414"
-      }
-    ]
-  },
-  {
-    "slug": "n-0ef8f6bc3a",
-    "category": "경제·증시 브리핑",
-    "keyword": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑",
-    "traffic": "주요 이슈",
-    "date": "2026-12-24",
-    "updated": "2026-12-24 10:23 KST",
-    "news": [
-      {
-        "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑",
-        "source": "SBS 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FMzBYUGhfT2MwYjdhLWhEdk44dFRSU0pqWEdGLS1Vam9MWFFTdlBmR3JOSW9hdGVTRkFxNEtHS2l5dEgzTDZIYjRhdWdHczBhR05JZ2o0ZVVwanVORjJ0THMteWZjc3lBelE?oc=5"
       }
     ]
   }
