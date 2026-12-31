@@ -1,5 +1,345 @@
 [
   {
+    "slug": "t-b6da8e4070",
+    "category": "실시간 급상승",
+    "keyword": "골프장",
+    "traffic": "500+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/"
+      },
+      {
+        "title": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8752908"
+      },
+      {
+        "title": "골프장 캐디 비용도 현금 외 카드·간편결제 가능해진다",
+        "source": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2667221"
+      }
+    ]
+  },
+  {
+    "slug": "t-1670ca05c7",
+    "category": "실시간 급상승",
+    "keyword": "삼성 갤럭시 z 시리즈",
+    "traffic": "2000+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "삼성전자, 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261230000087"
+      },
+      {
+        "title": "갤럭시 Z 시리즈, 폴드 펼치자 '텍스트힙' 플립 접으니 '인생셀피'…완성형 폴더블에 MZ 열광",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/2026123004161"
+      },
+      {
+        "title": "‘폴더블 전쟁’ 호기롭게 참전했지만…끝내 갤럭시 못 넘은 아이폰 [2026 스마트폰 결산]",
+        "source": "매일경제",
+        "url": "https://m.mk.co.kr/amp/12244222"
+      }
+    ]
+  },
+  {
+    "slug": "t-1aeaac220d",
+    "category": "실시간 급상승",
+    "keyword": "한국투자공사",
+    "traffic": "200+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "공제회·KIC 전주행에 이직 고민 깊어진 여의도 주니어들",
+        "source": "인베스트조선",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080158.html"
+      },
+      {
+        "title": "[단독] '신의 직장' 붙고도 안 간다…교직원공제회 합격자 20% 입사 포기",
+        "source": "MTN 머니투데이방송",
+        "url": "https://news.mtn.co.kr/article/2026122916591820268"
+      },
+      {
+        "title": "[이효지의 숫자 너머] 직주근접을 거부하는 사람들",
+        "source": "연합인포맥스",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451149"
+      }
+    ]
+  },
+  {
+    "slug": "t-47994211e0",
+    "category": "실시간 급상승",
+    "keyword": "광고",
+    "traffic": "200+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "여전히 묵묵히 토스트 굽는 ’알바생 이순채’…뜻밖의 ’유료 광고’ 정체",
+        "source": "연합뉴스TV",
+        "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231094708EOl"
+      },
+      {
+        "title": "[자막뉴스] 연말 휩쓴 '이순채 열풍', 마무리도 남달랐다…이삭이 보낸 편지 소개",
+        "source": "SBS 뉴스",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917978"
+      },
+      {
+        "title": "‘2800만뷰’ 이순채 첫 광고는 이삭토스트?…뜻밖의 광고 내용에 ‘뭉클’",
+        "source": "주간조선",
+        "url": "https://weekly.chosun.com/news/articleView.html?idxno=61229"
+      }
+    ]
+  },
+  {
+    "slug": "t-318f004e6e",
+    "category": "실시간 급상승",
+    "keyword": "최가온",
+    "traffic": "200+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "[2026 연말 결산④] 쿨링 브레이크·폭염중단·시스템 먹통…기후변화, 스포츠도 멈췄다",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261230000989"
+      },
+      {
+        "title": "최가온부터 안세영까지, 2026년 한국 스포츠를 빛낸 주역들 [2026 결산②]",
+        "source": "쿠키뉴스",
+        "url": "https://www.kukinews.com/article/view/kuk202612300188"
+      },
+      {
+        "title": "[송석록의 생각 한편] 선수는 이겼고, 시스템은 졌다…2026 한국 스포츠 성적표가 남긴 질문",
+        "source": "스포츠경향",
+        "url": "https://sports.khan.co.kr/article/202612301536003"
+      }
+    ]
+  },
+  {
+    "slug": "t-81abdee259",
+    "category": "실시간 급상승",
+    "keyword": "미사일",
+    "traffic": "200+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "[영상] 러·우크라 새해 휴전 돌입…직전까지 난타전 \"北미사일 사용\"",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261231086800704"
+      },
+      {
+        "title": "푸틴 “국제법 위반”…‘침묵’ 젤렌스키, 뒷전 밀릴까 우려",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8751418"
+      },
+      {
+        "title": "우크라 “美의 쿠바 공습으로 푸틴 공세 대담해질 것”",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Inter/article/all/20261230/135287708/2"
+      }
+    ]
+  },
+  {
+    "slug": "t-44af1bb3fb",
+    "category": "실시간 급상승",
+    "keyword": "기상청",
+    "traffic": "200+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "[인사] 기상청",
+        "source": "DongA Science",
+        "url": "https://www.dongascience.com/ko/news/81691"
+      },
+      {
+        "title": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261231088700004"
+      },
+      {
+        "title": "새해 첫날 서울 영하 14도 강추위…자치구청사 24시간 개방",
+        "source": "서울경제",
+        "url": "https://www.sedaily.com/article/20133122"
+      }
+    ]
+  },
+  {
+    "slug": "t-89fbb969c3",
+    "category": "실시간 급상승",
+    "keyword": "신창재",
+    "traffic": "100+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "신창재 교보생명 회장, 주담대 조기상환 통지…새 우군 유치 막바지",
+        "source": "인베스트조선",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080064.html"
+      },
+      {
+        "title": "[교보운용 홀로서기] 두 아들 상무 올린 신창재…물려줄 지분은 99.99% 담보",
+        "source": "딜사이트",
+        "url": "https://dealsite.co.kr/articles/174911"
+      }
+    ]
+  },
+  {
+    "slug": "t-9f23281909",
+    "category": "실시간 급상승",
+    "keyword": "비발디 파크",
+    "traffic": "200+",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612298560i"
+      },
+      {
+        "title": "소노인터내셔널, 이수지 출연 비발디파크 겨울 브랜드 영상 공개",
+        "source": "로이슈",
+        "url": "https://www.lawissue.co.kr/view.php?ud=202612291411579328204ead0791_12"
+      },
+      {
+        "title": "이수지 '동장군' 변신…비발디파크 겨울 브랜드 필름 공개",
+        "source": "국제뉴스",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3795732"
+      }
+    ]
+  },
+  {
+    "slug": "n-d50aff286b",
+    "category": "경제·증시 브리핑",
+    "keyword": "한은 등 6개 기관 노조 광화문 집회…“지방 이전 철회 때까지 공동 투쟁”",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "한은 등 6개 기관 노조 광화문 집회…“지방 이전 철회 때까지 공동 투쟁”",
+        "source": "KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVWNrMWhXenZMTHFvcFFERFc0VUxGLV9nbE1hZXEybV96cXgwZnJiMldSRzlTcE0xVzYtcVBzUnlXMjJtZzNjRUJvN010Mzd1azVqZ2JSR1ZFYXM?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-0a3dcf46fa",
+    "category": "경제·증시 브리핑",
+    "keyword": "새해 은행권 대출문 열린다…신한·하나·우리銀 신용대 제한 해제",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "새해 은행권 대출문 열린다…신한·하나·우리銀 신용대 제한 해제",
+        "source": "연합인포맥스",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LNHJhekdNM1Z0MjFGRGhCZEt5bXB1amV5QVE5MmVRdTNjcTd5c0xac2M4RUdoblF5dU42dGxkRWx3WTNrdWxvT2JLWGozSDBYem9MS2ZhRkl3bkswSmlQVFFFbE5uXzh5V0VlRm1VVVk?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-bcb86c7166",
+    "category": "경제·증시 브리핑",
+    "keyword": "[2027 달라지는 부동산 제도] 월세 세액공제 최대 238만 원…다주택자 양도",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "[2027 달라지는 부동산 제도] 월세 세액공제 최대 238만 원…다주택자 양도세 중과 2년간 완화",
+        "source": "글로벌이코노믹",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUkI5R3dfZU9ZaHFrWk5aOXRVU2VLa1NreXBqZVB4b0I4TUI5Y1BYV2FCTHl0Qm5OWkxvOGdhaXp4NTF3NVIyV3JWRlNIRUtnQ0dJQmRpT3pVWnhoYmpkM2Vxd2IyRjNmMFYzZU02U2NTWGNxcExyRG0yQTRnTHBjSjJLV1k?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-43f4b06375",
+    "category": "경제·증시 브리핑",
+    "keyword": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 ",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
+        "source": "YTN",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5naTUzcmdjNE9BdUtBUENFSmRnTmpGdlRQVmhtR1M2eGpOX05fdktTcmVBMHV3aEFiYWQyc1UwRnk4WHhONkJTa0VidmFBTlUzU0pocjI1eHVMMTE3MXc?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-77806ebfac",
+    "category": "IT·테크 브리핑",
+    "keyword": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나",
+        "source": "조선일보",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1ZzMm1rbkNpTWE2V0lGaUdvUmI4VDhoM2taZFBabmt6YXluWVowUWlOZzBwUE84QjJ3NVBROFF1SGstQnNKUGVzTGVxNDRyUjlZa1RDWDVDTzBzYnNSZFZDNlRpLUVFbk1BZnhLclgtTnF0WjNLR21VcW9LdjVzMGNnTQ?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-b87ce198d2",
+    "category": "IT·테크 브리핑",
+    "keyword": "[단독] 美에 AI칩 자료 제출 거부 땐…韓 GPU 구매 막힐 수도 [김주완의 ",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "[단독] 美에 AI칩 자료 제출 거부 땐…韓 GPU 구매 막힐 수도 [김주완의 AX 인사이드]",
+        "source": "한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPYUVoSV9TbEEtcllRd19pdWpDVGtfRUYxZ0o2UVFjREE0a1U4ZFZ6bkEyOHkyUWFmOHMzR3BOUXhrcTA1M1RrQXZsY1pJazVuR05QdXBnaTdkdw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-1be364bc86",
+    "category": "IT·테크 브리핑",
+    "keyword": "[경제포커스] 우리가 알던 車의 종말, 한국은 모른다",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "[경제포커스] 우리가 알던 車의 종말, 한국은 모른다",
+        "source": "조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNTB1QldhQnZqX0l2LWJiNTlPUlhPN2JUTGdramxBa1VobzJqUGRoUDRQRG5pVlV0b3F2RUM1RU02MVdwcTBOVTFzWmEtajVKb1JFa2pjSDVHUVVqcllmSXozV09LVHhiOFVsU1otTjZpRzdsV0FJRF9McHJRSjBQeWg2SU5OWFI3ZnZTXw?oc=5"
+      }
+    ]
+  },
+  {
+    "slug": "n-446f115d52",
+    "category": "IT·테크 브리핑",
+    "keyword": "\"韓 양자컴 투자 너무 늦어…SW·알고리즘은 아직 기회\"",
+    "traffic": "주요 이슈",
+    "date": "2026-12-31",
+    "updated": "2026-12-31 15:08 KST",
+    "news": [
+      {
+        "title": "\"韓 양자컴 투자 너무 늦어…SW·알고리즘은 아직 기회\"",
+        "source": "이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdE1ab2k4ZS1YNkh4azh4TWFZTTNpdWdKQU1rSFRKTk13MzNiS212aWpjejd5NWtTdl9Kblo1RlUwUEl3LXd3MHQ1TFhUQTZwenFveDE2aGsxQmNMSWtzU19RZDdyZlJpTDluazZyTzljeEh5azFUWGYyZnpJVFU0bw?oc=5"
+      }
+    ]
+  },
+  {
     "slug": "t-382a677868",
     "category": "실시간 급상승",
     "keyword": "송일국",
@@ -1551,381 +1891,6 @@
         "title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
         "source": "뉴스1",
         "url": "https://www.news1.kr/entertain/broadcast-tv/6402254"
-      }
-    ]
-  },
-  {
-    "slug": "t-e2da5d2e6b",
-    "category": "실시간 급상승",
-    "keyword": "피싱",
-    "traffic": "200+",
-    "date": "2026-12-30",
-    "updated": "2026-12-30 02:11 KST",
-    "news": [
-      {
-        "title": "안랩, 보안 수칙 7가지 공개…\"출처 불분명한 링크 열람 자제\"",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261229029600017"
-      },
-      {
-        "title": "연말정산·택배 배송 알림도 의심해야…안랩, 연말연시 피싱 주의보",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261229000075"
-      },
-      {
-        "title": "'연말정산 환급금 받아가세요'...함부로 클릭하면 개인정보 털린다",
-        "source": "파이낸셜뉴스",
-        "url": "https://www.fnnews.com/news/202612290950113111"
-      }
-    ]
-  },
-  {
-    "slug": "t-8679b44c00",
-    "category": "실시간 급상승",
-    "keyword": "삼성전기",
-    "traffic": "10000+",
-    "date": "2026-12-30",
-    "updated": "2026-12-30 02:11 KST",
-    "news": [
-      {
-        "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/2026122991751"
-      },
-      {
-        "title": "삼성전기 15조 투자 약속에도…부지 찾느라 하세월",
-        "source": "SBS 뉴스",
-        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912409"
-      },
-      {
-        "title": "AI 기판 납품에만 1년…삼성전기·LG이노텍, 10조 투자 승부수",
-        "source": "메트로신문",
-        "url": "https://www.metroseoul.co.kr/article/20261229500861"
-      }
-    ]
-  },
-  {
-    "slug": "t-cbff6d8a23",
-    "category": "실시간 급상승",
-    "keyword": "임창정",
-    "traffic": "200+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "서하얀, ♥임창정과 신혼각.. \"임착한, 몰래 마중\" 꿀 뚝뚝",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/HA3DSOBRGJRDOZJRMM3DCNBTHE/"
-      },
-      {
-        "title": "화천군, 전국 기관·단체와 교류 확대…생활인구 500만명 목표",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261229081400062"
-      },
-      {
-        "title": "화천산천어축제 개막 앞두고 겨울밤 수놓은 화려한 선등거리",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/national/regional/2026/12/29/XWBOOFOG6VB77EH6KGP7RPVCLQ/"
-      }
-    ]
-  },
-  {
-    "slug": "t-5f01b101e8",
-    "category": "실시간 급상승",
-    "keyword": "사랑이 온다",
-    "traffic": "1000+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "‘사랑이 온다’ 배정남, 박유나·미람 삼각 로맨스 본격화",
-        "source": "뉴스인사이드",
-        "url": "https://www.newsinside.kr/news/articleView.html?idxno=5082082"
-      },
-      {
-        "title": "[사랑이 온다] “제가 아저씨를 좋아합니다” 박유나 폭탄 고백에 폭발한 강애심 “썩 나가!”",
-        "source": "KBS연예",
-        "url": "https://kstar.kbs.co.kr/list_view.html?idx=417718"
-      },
-      {
-        "title": "‘사랑이 온다’ 박유나, ♥배정남에 직진 고백…강애심 앞 무릎 꿇고 “흥식 아저씨 좋아해”",
-        "source": "스포츠경향",
-        "url": "https://sports.khan.co.kr/article/202612272237003"
-      }
-    ]
-  },
-  {
-    "slug": "t-cf9bb2b7dc",
-    "category": "실시간 급상승",
-    "keyword": "노동조합",
-    "traffic": "1000+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "(보도설명) 재경부는 한국은행 이전 법안 관련 정부의 공공기관 이전계획과 연계하여 검토가 필요하다는 의견을 낸 바 있습니다.",
-        "source": "대한민국 정책브리핑",
-        "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435"
-      },
-      {
-        "title": "예보 지방 이전 저지되나…야당 법안 발의",
-        "source": "매일경제 마켓",
-        "url": "https://stock.mk.co.kr/news/view/1224961"
-      },
-      {
-        "title": "한은 \"지방 이전 발표 전 정부에 반대 의견 두 차례 전달\"",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261228169900002"
-      }
-    ]
-  },
-  {
-    "slug": "t-f75eaeca6e",
-    "category": "실시간 급상승",
-    "keyword": "풍자",
-    "traffic": "200+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "37kg 뺀 풍자 확 달라져, 이러니 보정 의혹 나오지 [DA★]",
-        "source": "스포츠동아",
-        "url": "https://sports.donga.com/ent/article/all/20261228/135279422/1"
-      },
-      {
-        "title": "'37kg 감량' 풍자, 몰라보게 예뻐졌는데..다이어트 중단 선언 \"내년 관둘것\" [핫피플]",
-        "source": "미주중앙일보",
-        "url": "https://www.koreadaily.com/article/20261228131049775"
-      },
-      {
-        "title": "\"나 빼고 다 속고 있다\" 풍자, 한라산 등반 중 혼자 거짓말 알아채",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/MM2DSODEG5RGMYZQHA2GKOBUG4/"
-      }
-    ]
-  },
-  {
-    "slug": "t-eb24f8530c",
-    "category": "실시간 급상승",
-    "keyword": "아이파크몰 용산점",
-    "traffic": "100+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "아이파크몰 용산점, 캡콤 팝업…'몬스터헌터' 등 굿즈 판매",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261228030700030"
-      },
-      {
-        "title": "닌텐도·플스 이어 캡콤까지…아이파크몰, 게임 성지 노린다",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261228_0003925264"
-      },
-      {
-        "title": "몬헌·바하·역재 등, 캡콤 스토어 서울 용산서 2주간 열린다",
-        "source": "게임메카",
-        "url": "https://www.gamemeca.com/view.php?gid=1786481"
-      }
-    ]
-  },
-  {
-    "slug": "t-7043f07e26",
-    "category": "실시간 급상승",
-    "keyword": "공공기관",
-    "traffic": "1000+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "李 \"조직 이기주의, 억지 주장에 흔들려선 안 돼\"‥공공기관 이전 거듭 강조",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/news/2026/politics/article/10003860_36911.html"
-      },
-      {
-        "title": "“공공기관 지방이전, 정부 역량 총집중해야!”",
-        "source": "인천일보",
-        "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340385"
-      },
-      {
-        "title": "이 대통령 “서울 사무실·집 비라고 공공기관 이전”",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750477"
-      }
-    ]
-  },
-  {
-    "slug": "t-ac6bd64c2f",
-    "category": "실시간 급상승",
-    "keyword": "클로드",
-    "traffic": "5000+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "'악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261229013800091"
-      },
-      {
-        "title": "클로드 무단 개인정보 수집 논란…미공개 연구 유출 의혹 이어 ‘AI 불안’ 증폭",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612291507001"
-      },
-      {
-        "title": "앤트로픽, '키보드 조작 횟수' 등 PC 개인정보 수집 논란",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261229000055"
-      }
-    ]
-  },
-  {
-    "slug": "t-473c08fcdd",
-    "category": "실시간 급상승",
-    "keyword": "회사",
-    "traffic": "1000+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "지주회사 규제 사각지대 여전…국외계열사 통한 우회출자 33건",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261229064200002"
-      },
-      {
-        "title": "지주사 총수 지분율 1년새 4%p 상승…체제 밖 계열사도 늘었다",
-        "source": "연합인포맥스",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451696"
-      },
-      {
-        "title": "대기업 지주사 ‘브랜드 사용료’ 1.5조…LG·SK가 절반 가까이",
-        "source": "이데일리",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=03539126645683440&mediaCodeNo=257"
-      }
-    ]
-  },
-  {
-    "slug": "t-bf2cb664b1",
-    "category": "실시간 급상승",
-    "keyword": "수수료",
-    "traffic": "100+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "김용태 GA협회장 “보험판매전문회사 법제화·분급제 안착 추진”",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20261229000150"
-      },
-      {
-        "title": "‘깜깜이’ 보험사별 계약체결비용…선지급·유지관리수수료 역산법",
-        "source": "보험저널",
-        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34701"
-      },
-      {
-        "title": "[2027 신년사] 김용태 GA협회장 \"소비자 권익 최우선 판매 문화 정착\"",
-        "source": "연합인포맥스",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451656"
-      }
-    ]
-  },
-  {
-    "slug": "t-734cb9b805",
-    "category": "실시간 급상승",
-    "keyword": "의정부시",
-    "traffic": "500+",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "춘천시, 국제스케이트장 재공모 대응…송암스포츠타운 강점 부각",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261228147000062"
-      },
-      {
-        "title": "김원기 의정부시장 “국제스케이트장 반드시 의정부에 유치하겠다”",
-        "source": "경기일보",
-        "url": "https://www.kyeonggi.com/article/20261229580307"
-      },
-      {
-        "title": "태릉 국가대표 빙상장, 하남으로 오나!",
-        "source": "하남일보",
-        "url": "http://www.hanamilbo.net/news/articleView.html?idxno=12941"
-      }
-    ]
-  },
-  {
-    "slug": "n-f9fc296016",
-    "category": "경제·증시 브리핑",
-    "keyword": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-    "traffic": "주요 이슈",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-        "source": "MBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81TFNabWhKam16OWdPWDAwZi1ZVm80MUJMa2tmVGc1ME11R0xXN0c3R0JNT0xGR1FoaXdIc3ZLUUhYYWQyZHJhUm1MRmhWaG1icC1PQUMzZ09saFNSUlRQOFpyV3h3V3ViM3J5WmpkdWpQRnJPamfSAXZBVV95cUxPcnVpdnRpVGVDZzdZallzX0RPdDZPWlF2VkxhMWJNWTRaVjlHUjJ3MXpUQ0MybUJ1QXdNRkVXSGRRdjdSakxnakRRb2xPQlItTmtjODRJVzlrNk9NamdzZkVxWnJ6c3VJMWZlaTkzdGJ5WXVuQTB3?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-5f6c3d3742",
-    "category": "경제·증시 브리핑",
-    "keyword": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-    "traffic": "주요 이슈",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-        "source": "한국무역협회-KITA.NET",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaWVzYnhET2VwYnhnTFA4dVFaVGlQX1ZDSXJycy1mSGlLWHA4NFVTbU0zck91eWZHOXd6ZGFzUkNVaklicTR6ek40VHNLMGpxLUJFMDdpRVI2ME5tMmFMVlhXMkRmd29jYzZxOTEzaWhKMF9HdjRtQXRZdTJCaGRWTHVOQ0RRbEF0SEgxMkhkSjdsY2hxWmFEbXNjZlRhZ2RnS2dSNEJvUW8xT3NnUXptYVUwaGRITnp4UlQ2MzJVbVlFV25PdVA4OTdoUDRoN0pJYlZKVzFR?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-07885e7eed",
-    "category": "경제·증시 브리핑",
-    "keyword": "美 반도체 규제에 전문가들 \"中 보복 가능성…희토류·농산물 카드 주목\"",
-    "traffic": "주요 이슈",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "美 반도체 규제에 전문가들 \"中 보복 가능성…희토류·농산물 카드 주목\"",
-        "source": "연합인포맥스",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9INHJPcXZJeDliN0JoZjMxYjAxS3hudi1PekMyNEI2X05qZTFJRlQtZ0lyWTg1LUNSREZKcjd5SFZLNjFyckV2Sng4ektXdFA2b1J5aUNOTzAybzFnemhGd2RhX0EtaFJ1N3JvMzJqSzDSAXRBVV95cUxPR1JHSDctZ1Ywd0hoNUpCY3pxUVNMdEN0RXZFb3lrVVJuVXo3NG5pVFBfdG9ITndDbFVLaDh4T3FJd1JCS2VpZWtaRUlDSHdkdmpsNWFHR3lqaDhDYWQzUndFVWJDTXRPS3kyZ2hrODRMVUVMNg?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-6b4957a705",
-    "category": "경제·증시 브리핑",
-    "keyword": "가계대출 금리 5.11%, 3년9개월 만에 ‘최고’…주담대는 7개월 만에 하락",
-    "traffic": "주요 이슈",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "가계대출 금리 5.11%, 3년9개월 만에 ‘최고’…주담대는 7개월 만에 하락",
-        "source": "한겨레",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpRDlNN0hIeklZVXNMQm0tTGFOVzJMY0RBYWlPZXphSHBQUmZPWTdvMjNuTWZOVkJ4TlpYdzdZemdYblRhSXhKdllHSy0zaEZQNFpveGE5NmdXUzA5anZLcmU3Zlh2b29kMnhPazlJcktLZw?oc=5"
-      }
-    ]
-  },
-  {
-    "slug": "n-0f2f5393d7",
-    "category": "IT·테크 브리핑",
-    "keyword": "\"이런 수준의 드론으로 미국 위협?\" 미·유럽 전문가들 트럼프 의도 의문",
-    "traffic": "주요 이슈",
-    "date": "2026-12-29",
-    "updated": "2026-12-29 15:58 KST",
-    "news": [
-      {
-        "title": "\"이런 수준의 드론으로 미국 위협?\" 미·유럽 전문가들 트럼프 의도 의문",
-        "source": "조선일보",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRElNTmlqMTRiM3diVTljbE8xWGM2WDducmpyX2ZZQW41VkZOc2xLc2RqaC1ERnpzMlhxRXBEUDBXVVY0bDFsV29QclNRZEZTZ0QtdGwwa3d0ck9jbE94d0R5NXpPTDVIb0VhLVE5bjNCM05rOGlLdEFmR3FjRDktUWlQSGgtOFU3bnJIbGxSc282SVFiLWFQMUUyZE1xQQ?oc=5"
       }
     ]
   }
